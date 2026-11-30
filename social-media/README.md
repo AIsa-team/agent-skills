@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the Social Media category](../.github/assets/readme-headers/social-media.svg)
+
 # Social Media Skills
 
 Twitter/X intelligence and engagement plus YouTube discovery and SERP research.

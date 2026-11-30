@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the AI Models category](../.github/assets/readme-headers/ai-models.svg)
+
 # AI Models Skills
 
 AIsa provider setup and unified model routing for Chinese and global LLMs.

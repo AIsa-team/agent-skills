@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the Financial & Markets category](../.github/assets/readme-headers/financial.svg)
+
 # Financial & Markets Skills
 
 Market data, stock research, portfolio tracking, prediction markets, and financial forecasting.

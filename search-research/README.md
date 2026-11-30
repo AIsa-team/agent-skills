@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the Search & Research category](../.github/assets/readme-headers/search-research.svg)
+
 # Search & Research Skills
 
 Web, academic, Tavily, Perplexity, and recent multi-source research workflows.
