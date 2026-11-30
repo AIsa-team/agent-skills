@@ -12,6 +12,8 @@
   },
   "upstreams": [
     "aisa-authentication",
+    "aisa-mcp",
+    "aisa-cli",
     "aisa-api-social-media"
   ]
 }
