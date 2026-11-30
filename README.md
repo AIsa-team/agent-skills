@@ -1,4 +1,4 @@
-![AIsa switchboard showing the eight Agent Skills categories](./.github/assets/readme-headers/catalog.svg)
+![AIsa switchboard showing the ten Agent Skills categories](./.github/assets/readme-headers/catalog.svg)
 
 # AIsa Agent Skills
 

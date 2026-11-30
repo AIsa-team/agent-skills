@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the AIsa Connect category](../.github/assets/readme-headers/aisa-connect.svg)
+
 # AIsa Connect Skills
 
 Nine on-demand, cross-app workflows for the five audiences in the Connect
