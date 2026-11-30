@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the Marketing category](../.github/assets/readme-headers/marketing.svg)
+
 # Marketing Skills
 
 SEO research, article SEO + GEO review, and creator/KOL discovery workflows.

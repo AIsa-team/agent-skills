@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the AIsa Creators category](../.github/assets/readme-headers/aisa-creators.svg)
+
 # AIsa Creators
 
 Choose the workflow that matches the campaign question. Each skill installs independently.

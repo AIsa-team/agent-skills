@@ -1,3 +1,5 @@
+![AIsa switchboard highlighting the E-commerce category](../.github/assets/readme-headers/e-commerce.svg)
+
 # E-commerce Skills
 
 Product selection, pricing, tracking, compliance research, and research-led product content production through AIsa.
