@@ -10,7 +10,7 @@ npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/
 
 To try an unpublished checkout, run `npx skills add ./social-media/benchmark-social-accounts` from the repository root. Then paste any prompt below into your agent. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
 
-Each example identifies its quoted or actual AIsa cost. When you run a prompt, use the fresh quote and label the charge “unavailable” if AIsa does not return it.
+The screenshots show results from November 30, 2026. The cost below each one is the actual charge for the AIsa reads used in that comparison.
 
 ## Instagram engagement rate calculator
 
@@ -25,11 +25,9 @@ with missing counts. Render one charcoal AIsa card with orange accents, one link
 per account, and the actual AIsa cost in USD, or “unavailable.”
 ```
 
-> **Screenshot placeholder · Instagram Reels**
->
-> Capture both handles, median rates, usable Reel counts, follower snapshot date, example links, and the cost footer.
+![Instagram Reels median engagement per follower. Patagonia scored 0.0698% across seven Reels and The North Face scored 0.0326% across six.](assets/instagram-reels-patagonia-the-north-face-2026-11-30.png)
 
-**Example cost.** AIsa quoted **$0.112** for two public profile reads and one Reels page per handle on November 30, 2026.
+**Actual AIsa cost was $0.056** for two public profile reads and two Reels pages. [Patagonia’s sample Reel](https://www.instagram.com/reel/Dfpq_I5DHVb/) · [The North Face’s sample Reel](https://www.instagram.com/reel/Df4_IGIJ33n/)
 
 ## Engagement rate calculator
 
@@ -44,11 +42,9 @@ and quote its caption opening if available. Use metadata only. Render one charco
 card with orange accents and the actual AIsa cost in USD, or “unavailable.”
 ```
 
-> **Screenshot placeholder · TikTok videos**
->
-> Capture both per-view rates, the usable video counts, the two linked examples and their caption openings, and the cost footer.
+![TikTok median engagement per view. Duolingo scored 9.70% across three videos and Babbel scored 3.14% across seven.](assets/tiktok-duolingo-babbel-2026-11-30.png)
 
-**Example cost.** On November 30, 2026, the two first-page reads cost **$0.028** in total ($0.014 per account). The median was **9.70%** for Duolingo across three eligible videos and **3.14%** for Babbel across seven.
+**Actual AIsa cost was $0.028** for the two first-page reads ($0.014 per account). [Duolingo’s sample video](https://www.tiktok.com/@duolingo/video/7710349070543375629) · [Babbel’s sample video](https://www.tiktok.com/@babbel/video/7709522868547095838)
 
 ## YouTube channel stats
 
@@ -63,11 +59,9 @@ each channel. Render one charcoal AIsa card with orange accents, keeping channel
 separate from sample metrics. Include the actual AIsa cost in USD, or “unavailable.”
 ```
 
-> **Screenshot placeholder · YouTube channels**
->
-> Capture the dated subscriber counts, sample sizes and dates, median views, the two linked video titles, and the cost footer.
+![MKBHD had 21.5M subscribers and 12.15M median views across eight uploads. Mrwhosetheboss had 23.1M subscribers and 12.00M median views across six.](assets/youtube-mkbhd-mrwhosetheboss-2026-11-30.png)
 
-**Example cost.** AIsa quoted **$0.056** for two channel lookups and one Videos page per channel on November 30, 2026.
+**Actual AIsa cost was $0.056** for two channel lookups and two Videos pages. The most-viewed sampled uploads were [MKBHD’s iPhone Duo review](https://www.youtube.com/watch?v=ESABTN4VtrA) and [Mrwhosetheboss’s futuristic tech test](https://www.youtube.com/watch?v=nQdXp6HKKik).
 
 <details>
 <summary>How we chose these examples</summary>
