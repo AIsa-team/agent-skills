@@ -10,7 +10,7 @@ npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/
 
 To try an unpublished checkout, run `npx skills add ./social-media/benchmark-social-accounts` from the repository root. Then paste any prompt below into your agent. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
 
-The prices below are quotes for the specified first-page reads. When you run a prompt, use the fresh quote and label the charge “unavailable” if AIsa does not return it.
+Each example identifies its quoted or actual AIsa cost. When you run a prompt, use the fresh quote and label the charge “unavailable” if AIsa does not return it.
 
 ## Instagram engagement rate calculator
 
@@ -33,10 +33,10 @@ per account, and the actual AIsa cost in USD, or “unavailable.”
 
 ## Engagement rate calculator
 
-**Whose TikTok videos generate more interaction per view?** Duolingo and Ryanair both use humor. This comparison measures likes and comments per view and gives you two openings to inspect. The denominator here is video views, so compare these rates within TikTok.
+**Which language-learning app gets more likes and comments per TikTok view?** Compare Duolingo and Babbel on the same platform. Read a caption from each account alongside its median to see what each brand asks its viewers to engage with.
 
 ```text
-Use benchmark-social-accounts to compare @duolingo and @ryanair on TikTok. From the first
+Use benchmark-social-accounts to compare @duolingo and @babbel on TikTok. From the first
 page per account, take up to 10 original, unpinned videos published 7–60 days ago.
 Calculate 100 × (likes + comments) / views per video with complete counts and positive
 views. Show each account’s median rate and usable sample size. Link one video per account
@@ -48,7 +48,7 @@ card with orange accents and the actual AIsa cost in USD, or “unavailable.”
 >
 > Capture both per-view rates, the usable video counts, the two linked examples and their caption openings, and the cost footer.
 
-**Example cost.** AIsa quoted **$1.372** for one latest-videos page per handle, with pinned videos excluded and media downloads disabled, on November 30, 2026.
+**Example cost.** On November 30, 2026, the two first-page reads cost **$0.028** in total ($0.014 per account). The median was **9.70%** for Duolingo across three eligible videos and **3.14%** for Babbel across seven.
 
 ## YouTube channel stats
 
