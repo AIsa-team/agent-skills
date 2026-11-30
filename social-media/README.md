@@ -10,7 +10,7 @@ This category contains 9 self-contained Agent Skills.
 
 | Skill | Version | Description |
 |---|---|---|
-| [benchmark-social-accounts](./benchmark-social-accounts/) | 1.0.0 | Compare public Instagram Business or Creator accounts for a brand or social team. Benchmark observed formats, posting patterns and visible interactions across named peers and propose experiments backed by example posts. |
+| [benchmark-social-accounts](./benchmark-social-accounts/) | 1.0.0 | Benchmark named public social accounts on X, Instagram, TikTok, YouTube, LinkedIn, Facebook, Threads, and other platforms with an accessible author feed. Compare posting patterns, formats and visible engagement, with linked examples and experiments. |
 | [find-social-conversations](./find-social-conversations/) | 1.0.0 | Find public X conversations about a product, problem, buying decision or topic. Return a dated, source-linked shortlist with the need expressed in each thread and a useful contribution the user could make. |
 | [improve-youtube-retention](./improve-youtube-retention/) | 1.0.0 | Analyze where viewers drop off or rewatch a video on their own YouTube channel. Align a retention curve with available timed captions and recommend timestamped edits with a way to measure each change. |
 | [manage-location-reviews](./manage-location-reviews/) | 1.0.0 | Find unanswered reviews on connected Google Business Profiles and Facebook Pages. Group issues by location, identify recurring service problems, draft replies, and post selected responses with authorization. |

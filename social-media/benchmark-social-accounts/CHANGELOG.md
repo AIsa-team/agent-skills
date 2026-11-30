@@ -2,4 +2,4 @@
 
 ## 1.0.0
 
-- Compare public Instagram Business or Creator accounts for a brand or social team.
+- Benchmark named public accounts using platform-specific author feeds, consistent sampling and comparable visible metrics.

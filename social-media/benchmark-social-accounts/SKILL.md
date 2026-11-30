@@ -1,6 +1,6 @@
 ---
 name: benchmark-social-accounts
-description: "Compare public Instagram Business or Creator accounts for a brand or social team. Benchmark observed formats, posting patterns and visible interactions across named peers and propose experiments backed by example posts."
+description: "Benchmark named public social accounts on X, Instagram, TikTok, YouTube, LinkedIn, Facebook, Threads, and other platforms with an accessible author feed. Compare posting patterns, formats and visible engagement, with linked examples and experiments."
 license: MIT
 metadata:
   version: "1.0.0"
@@ -57,19 +57,22 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 - `429`: rate limited. Wait and retry with backoff. Details: https://aisa.one/docs/api-reference/rate-limits
 <!-- aisa-rules:end -->
 
-## Establish comparable coverage
+## Select the peer accounts and feeds
 
-Take the peer handles, comparison period or post count, and the decision the user wants to make. List connected accounts and select the intended Instagram account. Business Discovery requires an Instagram account connected through **Facebook Login**. The supplied handles are public Business or Creator profiles; the authorized `accountId` is the user's lookup account. Report private, personal or inaccessible peers individually.
+Take the peer handles or profile URLs, the platform for each, and a shared date window or post count. If a handle could refer to several accounts, resolve it against the named platform and confirm the intended identity from the profile. Treat accounts with the same name on different platforms as separate until the evidence links them.
 
-Discover **Look up a public Instagram Business account** and pass the selected `accountId`, peer `username` and a bounded recent-media `limit`. Use the same limit and date rule across peers. The operation returns a recent slice. State the actual dates and number included for each account. Use `permalink` for durable evidence; platform media URLs can expire.
+Use the read routes in [Account feeds by platform](references/account-feeds.md). Start with the author's own recent posts. Only request a separate profile lookup when needed to resolve identity or to obtain a requested metric. Native public-provider reads use AIsa authorization. The Facebook Login prerequisite applies specifically to Instagram Business Discovery. For a platform outside the route table, discover a currently executable public author-feed operation, inspect its input schema and confirm that its results identify the requested author. If there is only a profile, keyword search, or an owned-account analytics operation, report the narrower coverage.
+
+## Collect a comparable sample
+
+- Apply the same window, cutoff timezone, inclusion rules and post cap across peers. Quote the scoped calls and additional pages within the task budget. Use each returned cursor unchanged and stop when it runs out or repeats. If sampling the latest N posts, report the different dates covered and avoid inferring a full posting cadence.
+- Check the author ID and publication time on each item. Exclude reposts, tagged items, replies or pinned items outside the window unless the user wants those cohorts. Quotes with original commentary can form their own cohort. Stop date-based paging only when feed order supports it. Deduplicate by platform and native post ID, including overlap between tabs or pages.
+- Retain account, platform, post ID/permalink, timestamp, format and available native counters. Use an explicit zero only when the source reported it. A hidden, omitted or inaccessible metric stays unknown. Report pagination, inaccessible accounts or partial sampling alongside results.
 
 ## Compare and recommend
 
-Classify posts using observed `mediaType`, `mediaProductType`, caption and publication time. Count a carousel once. Show each account's format mix, sample size, and median visible likes and comments per format where available. Report the number of observations behind each median. Hidden likes are null. If using total visible interactions, compare only posts with the same component metrics and disclose the denominator. The public response does not give private reach, saves, or conversion data.
+For each account show the number sampled, actual coverage dates, format mix, and medians of comparable visible metrics by format. Show the observed denominator for each median (e.g. likes on 7 of 10 posts). Calculate posting frequency only for a fully covered time window. Keep a carousel or a thread unit consistent across peers and identify how it was counted.
 
-Return a compact peer comparison, linked examples of recurring choices, and concrete tests for the user's account. For each test give the format, the change to try, and the metric the account owner could measure. Cite the returned posts and distinguish a pattern from a single outlier.
+Rank quantitative leaders within the same platform, format, metric definition and comparable observation period. For cross-platform comparisons, show format choices, themes, posting patterns and linked examples side by side. Keep views, impressions, likes, reactions, replies, reposts and saves separately labeled. If comparing interactions per follower within a platform, use the same visible components and a dated follower count across peers. Give the snapshot date next to the rate. Private reach or conversion requires separate authorized evidence.
 
-## Operation references
-
-- [List connected accounts](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_accounts)
-- [Look up a public Instagram Business account](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_accounts_accountid_2b1a7f)
+Return a peer comparison, representative source links (or native IDs when links are unavailable), and specific experiments for the user's account. Tie each experiment to an observed pattern and a metric the user can measure.
