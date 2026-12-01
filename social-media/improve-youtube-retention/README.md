@@ -12,33 +12,33 @@ From a checkout that contains this skill, run `npx skills add ./social-media/imp
 
 These examples use publicly released Studio observations. AIsa retrieved the source pages on December 1, 2026. For your own video, supply its ID and connect the channel with YouTube Analytics read access.
 
-## Youtube watch time
+## Compare YouTube watch time
 
 Did more people watching translate into longer sessions? Compare both measures for the same episode.
 
 ```text
 Use improve-youtube-retention with this published source:
-https://www.christianfrancis.media/theory/walmart-fashion-youtube-case-study/. Read the
+https://www.christianfrancis.media/theory/walmart-fashion-youtube-case-study/ Read the
 published Studio case study for Beth Djalali’s Walmart video. Compare first-day and
-week-one watch hours and average view duration. Keep cumulative windows labeled; propose
-one edit and how to test it. Render a charcoal AIsa card with orange accents; label
-observations and suggested edits separately and report the actual AIsa cost.
+week-one watch hours and average view duration. Keep cumulative windows labeled and
+propose one edit and how to test it. Render a charcoal AIsa card with orange accents.
+Label observations and suggested edits separately and report the actual AIsa cost.
 ```
 
 ![About 2,900 watch hours; average view duration 7:35. About 6,700 cumulative watch hours; average view duration 6:56.](assets/watch-hours-2026-12-01.png)
 
 **AIsa reported $0.00 for the source read.** [Read the published Studio observations](https://www.christianfrancis.media/theory/walmart-fashion-youtube-case-study/)
 
-## Average view duration youtube
+## Compare average view duration on YouTube
 
 How much of the extra runtime did viewers use? Compare minutes watched with the length of the upload.
 
 ```text
 Use improve-youtube-retention with this published source:
-https://matheusceltic.com/en/guides/youtube-retention-first-30-seconds/. Read the creator’s
+https://matheusceltic.com/en/guides/youtube-retention-first-30-seconds/ Read the creator’s
 published five-video study. Contrast runtime and average view duration, identify the
 outlier and propose an edit with a follow-up measure. Render a charcoal AIsa card with
-orange accents; label observations and suggested edits separately and report the actual
+orange accents. Label observations and suggested edits separately and report the actual
 AIsa cost.
 ```
 
@@ -46,17 +46,17 @@ AIsa cost.
 
 **AIsa reported $0.00 for the source read.** [Read the published Studio observations](https://matheusceltic.com/en/guides/youtube-retention-first-30-seconds/)
 
-## Audience retention
+## Find the steepest audience retention drop
 
 Which part of the introduction would you change first? Compare adjacent checkpoints before proposing the cut.
 
 ```text
 Use improve-youtube-retention with this published source:
-https://matheusceltic.com/en/guides/youtube-retention-first-30-seconds/. Read the three
+https://matheusceltic.com/en/guides/youtube-retention-first-30-seconds/ Read the three
 reported checkpoints for Claude Free vs Paid. Calculate adjacent drops in percentage
-points, prioritize a timestamped edit, and define a measurement for the next upload. Render
-a charcoal AIsa card with orange accents; label observations and suggested edits separately
-and report the actual AIsa cost.
+points, prioritize a timestamped edit, and define a measurement for the next upload.
+Render a charcoal AIsa card with orange accents. Label observations and suggested edits
+separately and report the actual AIsa cost.
 ```
 
 ![Retention moved from 81% to 59%, a 22 percentage-point drop. Retention moved from 59% to 51%, another 8 points.](assets/intro-checkpoints-2026-12-01.png)

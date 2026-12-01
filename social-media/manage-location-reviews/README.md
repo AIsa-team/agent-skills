@@ -19,10 +19,11 @@ See how many visitors actually left words you can act on.
 ```text
 Use manage-location-reviews with the newest 10 public Google reviews for Tate Modern in
 London. Show the date range, star distribution and how many have written feedback.
-Summarize the actionable feedback in English and link to it.
+Summarize the actionable feedback in English and link to it. Render one charcoal AIsa card
+with orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Tate Modern review snapshot with a rating split and one ticketing suggestion.](assets/tate-modern-reviews-2026-12-01.png)
+![Of 10 Tate Modern reviews, seven had five stars, three had four stars and one contained text.](assets/tate-modern-reviews-2026-12-01.png)
 
 The place lookup cost $0.003 and the review page cost $0.00015. The visitor wrote in Dutch. The card paraphrases their experience in English. [Read the visitor’s review](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkMlpubGpSbTFETkRNMVEwbEtSbFpJWDA4M2NVRRAB!2m1!1s0x0:0x1ffc6f23e06b9be7!3m1!1s2@1:CAIQACodChtycF9oOld2ZnljRm1DNDM1Q0lKRlZIX083cUE%7C%7C?hl=en)
 
@@ -33,10 +34,12 @@ Give a location manager a reply that addresses what the visitor personally exper
 ```text
 Use manage-location-reviews with the newest 10 public reviews of Tate Britain. Find a
 review with mixed feedback, separate firsthand experience from hearsay and draft a short
-reply for visitor services. Link the review and leave the reply as a draft.
+reply for visitor services. Link the review and leave the reply as a draft. Render one
+charcoal AIsa card with orange accents. Include the source and actual AIsa cost in USD, or
+“unavailable”.
 ```
 
-![Draft response that distinguishes a visitor’s experience from secondhand queue feedback.](assets/tate-britain-draft-2026-12-01.png)
+![A four-star Tate Lates reviewer enjoyed the event and relayed secondhand queue concerns. The draft thanks them and routes the feedback.](assets/tate-britain-draft-2026-12-01.png)
 
 The place lookup cost $0.003 and the review page cost $0.00015. Check the connected inbox before replying. [Read the Tate Lates review](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tad1h6RlZZVmRGYzJkdFNGTnhSa1UzZDFONE5tYxAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkZwXzFVYVdFc2dtSFNxRkU3d1N4Nmc%7C%7C?hl=en)
 
@@ -45,12 +48,14 @@ The place lookup cost $0.003 and the review page cost $0.00015. Check the connec
 Decide which finding belongs with one gallery and which spans both.
 
 ```text
-Use manage-location-reviews to compare the two saved pages of 10 newest Tate Modern and
-Tate Britain Google reviews. Count distinct written reviews per theme and locations
-represented. Suggest an owner for each theme and include representative public links.
+Use manage-location-reviews to compare the 10 newest public Google reviews each for Tate
+Modern and Tate Britain in London. Reuse saved pages if available. Count distinct written
+reviews per theme and locations represented. Suggest an owner for each theme and include
+representative public links. Render one charcoal AIsa card with orange accents. Include
+the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Cross-location theme counts for free access, Turner displays and event planning.](assets/tate-location-themes-2026-12-01.png)
+![Five of 20 reviews contained text. Free admission came up at both sites and Turner in two Tate Britain reviews.](assets/tate-location-themes-2026-12-01.png)
 
 No additional AIsa calls. Both saved location lookups and review pages together cost $0.00630. [Tate Modern](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkMlpubGpSbTFETkRNMVEwbEtSbFpJWDA4M2NVRRAB!2m1!1s0x0:0x1ffc6f23e06b9be7!3m1!1s2@1:CAIQACodChtycF9oOld2ZnljRm1DNDM1Q0lKRlZIX083cUE%7C%7C?hl=en) · [Free admission and Turner](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWRlV6bEdlbU5tYVdGdFMzZDViR05tVUhJNVQxRRAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkVFUzlGemNmaWFtS3d5bGNmUHI5T1E%7C%7C?hl=en) · [Turner collection](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkb09XaDRibkJIYzB4aVFXOWtjbGxPZUVwTk4wRRAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOldoOWh4bnBHc0xiQW9kcllOeEpNN0E%7C%7C?hl=en) · [Tate Lates](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tad1h6RlZZVmRGYzJkdFNGTnhSa1UzZDFONE5tYxAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkZwXzFVYVdFc2dtSFNxRkU3d1N4Nmc%7C%7C?hl=en)
 

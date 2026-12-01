@@ -20,11 +20,12 @@ Check two destinations and one local time before committing to a schedule.
 Use publish-social-posts in preview mode. Validate this single post for my connected X and
 LinkedIn on September 9, 2027 at noon America/New_York: “Look up with us on September 10
 for International Observe the Moon Night. You can observe from home or join a local group.
-#ObserveTheMoon” Show the UTC time, both destinations and the validator result. Stop before
-submission.
+#ObserveTheMoon” Show the UTC time, both destinations and the validator result. Stop
+before submission. Render one charcoal AIsa card with orange accents. Include the source
+and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Two-destination schedule preview with the converted time and a successful validation.](assets/cross-channel-schedule-2026-12-01.png)
+![The combined X and LinkedIn preview for noon in New York, 16:00 UTC, passed with zero issues.](assets/cross-channel-schedule-2026-12-01.png)
 
 AIsa validated the combined payload and returned no charge field. The cost is unavailable. [Post validation reference](https://aisa.one/docs/api-reference/aisa-social/post_aisa_social_apis_v1_social_tools_validate_post)
 
@@ -37,10 +38,11 @@ Use publish-social-posts in preview mode. Validate NASA’s first-quarter Moon p
 Instagram using this direct URL:
 https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/internal_resources/367/first-quarter.jpg?w=640&h=613&fit=clip
 Show any media issues and tell me what still needs checking before the post can be
-scheduled.
+scheduled. Render one charcoal AIsa card with orange accents. Include the source and
+actual AIsa cost in USD, or “unavailable”.
 ```
 
-![A real Instagram compatibility check for a public Moon image.](assets/instagram-photo-check-2026-12-01.png)
+![The Instagram validator accepted the public NASA image URL with zero media issues.](assets/instagram-photo-check-2026-12-01.png)
 
 AIsa returned no charge field for the media check. [NASA image](https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/internal_resources/367/first-quarter.jpg?w=640&h=613&fit=clip) · [NASA observing guide](https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/)
 
@@ -49,13 +51,16 @@ AIsa returned no charge field for the media check. [NASA image](https://assets.s
 Give the editor the exact missing input before sending them back to revise the photo or copy.
 
 ```text
-Use publish-social-posts to preview an Instagram post with the NASA photo from the
-preceding example, caption “Look up with us on September 10 for International Observe the
-Moon Night. #ObserveTheMoon”, and September 9, 2027 at noon America/New_York. No Instagram
-destination is selected. Report the actual validation issue and next step. Do not submit.
+Use publish-social-posts to preview an Instagram post with this NASA image
+(https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/internal_resources/367/first-quarter.jpg?w=640&h=613&fit=clip),
+caption “Look up with us on September 10 for International Observe the Moon Night.
+#ObserveTheMoon”, and September 9, 2027 at noon America/New_York. No Instagram destination
+is selected. Report the actual validation issue and next step. Do not submit. Render one
+charcoal AIsa card with orange accents. Include the source and actual AIsa cost in USD, or
+“unavailable”.
 ```
 
-![Blocked Instagram preflight naming the missing connected destination.](assets/instagram-schedule-blocker-2026-12-01.png)
+![The full Instagram preview failed because no connected destination account was selected.](assets/instagram-schedule-blocker-2026-12-01.png)
 
 The validator flagged `platforms[0].accountId`. AIsa returned no charge field. [Post validation reference](https://aisa.one/docs/api-reference/aisa-social/post_aisa_social_apis_v1_social_tools_validate_post)
 

@@ -20,10 +20,11 @@ Show how much one channel contributed and give the team a creative example to in
 Use report-social-performance with Channel 4’s public Paris 2024 Paralympics wrap-up
 (https://www.channel4.com/press/news/twenty-million-watch-channel-4-paralympics-tv-coverage-channel-secures-biggest-audience).
 Calculate TikTok’s share of reported social views and link one named clip. Label the
-reporting scope and propose two measurable tests.
+reporting scope and propose two measurable tests. Render one charcoal AIsa card with
+orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![TikTok share of public campaign views with a named sports clip.](assets/paralympics-tiktok-share-2026-12-01.png)
+![TikTok supplied about 73.2% of the 41 million campaign views reported by Channel 4.](assets/paralympics-tiktok-share-2026-12-01.png)
 
 Test a replay-first opening against a context-first opening using completion rate. Test a single-throw clip against a two-throw sequence using median views at seven days. The AIsa source read cost $0.00. [Campaign report](https://www.channel4.com/press/news/twenty-million-watch-channel-4-paralympics-tv-coverage-channel-secures-biggest-audience) · [Dan Pembroke clip](https://www.tiktok.com/@channel4sport/video/7411433792553897249)
 
@@ -35,10 +36,12 @@ Use like-for-like quarters and keep a standout upload separate from the channel 
 Use report-social-performance with Channel 4’s Q1 2024 social update
 (https://www.channel4.com/press/news/channel-4-trebles-viewing-tv-shows-youtube-and-digital-first-hits-channel-40).
 Compare UK YouTube full-episode views with Q1 2023. Show the absolute change, the
-publisher’s rounded percentage, one standout and two follow-up tests.
+publisher’s rounded percentage, one standout and two follow-up tests. Render one charcoal
+AIsa card with orange accents. Include the source and actual AIsa cost in USD, or
+“unavailable”.
 ```
 
-![Two comparable UK YouTube quarters and one standout documentary.](assets/channel-four-youtube-growth-2026-12-01.png)
+![Channel 4 UK YouTube full-episode views rose from 7.6 million to 23 million between Q1 2023 and Q1 2024.](assets/channel-four-youtube-growth-2026-12-01.png)
 
 Test a documentary playlist against a single-episode link using views per session. Compare two thumbnail treatments using click-through rate over matched windows. The AIsa source read cost $0.00. [Quarterly report](https://www.channel4.com/press/news/channel-4-trebles-viewing-tv-shows-youtube-and-digital-first-hits-channel-40) · [Featured documentary](https://www.channel4.com/programmes/the-kidnap-of-angel-lynn)
 
@@ -50,12 +53,13 @@ Distinguish the change in follower count from an engagement-rate comparison.
 Use report-social-performance with the U.S. Government Publishing Office’s FY2025 annual
 report
 (https://www.govinfo.gov/content/pkg/GOVPUB-GP-9c733daaffcd5befa675d8d0a019bc5f/pdf/GOVPUB-GP-9c733daaffcd5befa675d8d0a019bc5f.pdf#page=36).
-Compare Instagram follower counts with FY2024, calculate the net change and percentage, and
-compare the reported engagement rate with its cited benchmark in percentage points. Suggest
-two content tests.
+Compare Instagram follower counts with FY2024, calculate the net change and percentage,
+and compare the reported engagement rate with its cited benchmark in percentage points.
+Suggest two content tests. Render one charcoal AIsa card with orange accents. Include the
+source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Instagram follower-stock growth and a separately labeled benchmark gap.](assets/gpo-instagram-performance-2026-12-01.png)
+![GPO added 378 net Instagram followers. Its 7.85% engagement rate exceeded its cited 0.36% median by 7.49 percentage points.](assets/gpo-instagram-performance-2026-12-01.png)
 
 Test a marbling demonstration against a finished-object Reel using saves per reached account. Test voice-over against captions only using completion rate. The AIsa source read cost $0.008. [GPO annual report, “Social Media By the Numbers”](https://www.govinfo.gov/content/pkg/GOVPUB-GP-9c733daaffcd5befa675d8d0a019bc5f/pdf/GOVPUB-GP-9c733daaffcd5befa675d8d0a019bc5f.pdf#page=36)
 

@@ -20,10 +20,11 @@ Pick out a concrete question in a thread full of reactions.
 Use triage-social-replies on Channel 4’s Jonnie Peacock Reel
 (https://www.instagram.com/reel/C_clmGQMttK/). Read one page of top public comments. Show
 how many you reviewed, pick a factual question for the sports editor and draft a reply
-using the Diamond League’s official format guide.
+using the Diamond League’s official format guide. Render one charcoal AIsa card with
+orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Instagram triage card with one factual question, its owner and draft response.](assets/instagram-comment-queue-2026-12-01.png)
+![One of 14 top comments asked what the Diamond League is. The suggested reply explains the series and its final.](assets/instagram-comment-queue-2026-12-01.png)
 
 The AIsa comment page cost $0.042. Selected comment ID `17996125406688142`. [Original Reel and comments](https://www.instagram.com/reel/C_clmGQMttK/) · [Diamond League format](https://www.diamondleague.com/about/rules-format/)
 
@@ -36,10 +37,11 @@ Use triage-social-replies on one page of public English replies to @firefox on X
 VPN discussions, identify one question about the allowance and check whether a user
 followed up on an authenticity concern. Read the parent posts and draft only the useful
 reply. For the archived example, use https://x.com/i/status/2125656007825117360 and
-https://x.com/i/status/2127554988649873451.
+https://x.com/i/status/2127554988649873451. Render one charcoal AIsa card with orange
+accents. Include the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Support triage showing the monthly allowance question and a self-corrected authenticity concern.](assets/firefox-support-queue-2026-12-01.png)
+![The monthly VPN allowance question merits a factual reply. A different commenter had already corrected their concern about the ad.](assets/firefox-support-queue-2026-12-01.png)
 
 AIsa charged $0.003 for the search and $0.00030 for two parent lookups. [Allowance question](https://x.com/i/status/2125656007825117360) · [Initial concern](https://x.com/i/status/2127554988649873451) · [Follow-up](https://x.com/i/status/2127555691673952465) · [Mozilla’s official answer](https://support.mozilla.org/en-US/kb/built-in-vpn)
 
@@ -51,10 +53,11 @@ Preserve actionable criticism even when another reply in the conversation needs 
 Use triage-social-replies on these two public replies to Firefox’s mascot announcement:
 https://x.com/i/status/2126367540993466495 and https://x.com/i/status/2125634158185619628.
 Read the parent, route the redesign feedback and flag any conduct issue for a human. Give
-one optional reply draft. Leave the thread untouched.
+one optional reply draft. Leave the thread untouched. Render one charcoal AIsa card with
+orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
-![Moderation handoff distinguishing product criticism from a direct insult.](assets/firefox-moderation-review-2026-12-01.png)
+![Two critical replies on the mascot thread were routed separately to product feedback and human moderation.](assets/firefox-moderation-review-2026-12-01.png)
 
 The saved reply page came from the preceding example. The additional AIsa parent lookup cost $0.00015. [Parent post](https://x.com/firefox/status/2119847213828579413) · [Product feedback](https://x.com/i/status/2126367540993466495) · [Reply for review](https://x.com/i/status/2125634158185619628)
 
