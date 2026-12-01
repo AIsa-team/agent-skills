@@ -45,7 +45,7 @@ After I approve, schedule each ready post for its own time. Return the AIsa post
 and scheduling status for each platform, plus the actual AIsa cost in USD or “unavailable.”
 ```
 
-![Three draft posts for the same Moon watch. X and LinkedIn passed validation with separate test times. Instagram has a photo placeholder and needs a connected account.](assets/moon-watch-publication-preview-2026-12-01.png)
+![Moon watch schedule preview. X passed validation for Thursday at 11 p.m. EST and LinkedIn for Saturday at 6 a.m. EST. Instagram remains a draft awaiting a connected account and an approved photo.](assets/moon-watch-platform-schedule-2026-12-01.png)
 
 <details>
 <summary>How we chose this example</summary>
