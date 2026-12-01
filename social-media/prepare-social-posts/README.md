@@ -49,21 +49,30 @@ AIsa charged $0.005 for writing and $0.00 for the source read. The caption follo
 
 ## Build a three-day social media content calendar
 
-Hand the editor one post per day, with a platform and a clear action.
+Give the editor three drafts side by side, each with a space for the media it needs.
 
 ```text
-Use prepare-social-posts. Create a three-day mini social content calendar for a community
-astronomy club using NASA’s Observe the Moon at Home: look up, sketch how the Moon looks,
-compare what binoculars reveal. Each day one platform and under 18 words of ready-to-edit
-copy. Leave the publishing dates and accounts open. Public source:
-https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/ Render one charcoal
-AIsa card with orange accents. Include the source and actual AIsa cost in USD, or
-“unavailable”.
+Use prepare-social-posts to draft three nights of Moon observing for a community astronomy
+club. Use NASA’s observing activities as the source:
+https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/
+
+Day 1 on Instagram: invite readers to look up and notice the Moon’s shape.
+Day 2 on Facebook: ask readers to sketch the Moon in a journal.
+Day 3 on TikTok: ask what binoculars reveal that their eyes alone missed.
+Write one caption of fewer than 18 words per day. Leave dates and accounts open.
+
+Render a wide charcoal AIsa graphic titled “Three nights of Moon observing”, with orange
+accents and three equal-width cards in one horizontal row, Day 1 on the left. At the top
+of each card, show the day and a pill with the platform’s logo followed by its name.
+Between the pill and the caption, reserve a dashed media placeholder. Label the slots
+“Your sky photo”, “Your Moon sketch”, and “Your comparison video”, respectively.
+Keep each slot empty until I provide its asset, then display it in that same slot.
+Put the source and actual AIsa cost in USD, or “unavailable”, in a shared footer.
 ```
 
-![The calendar suggests an Instagram observation, a Facebook sketch and a TikTok binocular comparison.](assets/moon-observing-calendar-2026-12-01.png)
+![Three draft cards side by side. Each has a platform logo and name above a media placeholder and caption. Instagram invites a sky photo, Facebook a Moon sketch, and TikTok a binocular comparison video.](assets/moon-observing-calendar-2026-12-01.png)
 
-AIsa charged $0.005 for writing and $0.00 for the source read. The publishing team can choose dates and prepare the three assets. [NASA observing activities](https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/)
+AIsa charged $0.005 for the three captions and $0.00 for the source read. [NASA observing activities](https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/)
 
 <details>
 <summary>How we chose these examples</summary>
