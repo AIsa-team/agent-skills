@@ -3,7 +3,7 @@ name: triage-social-replies
 description: "Investigate product feedback and unmet needs in public X replies, or prioritize inbound comments and mentions on connected social accounts. Draft responses and send only the replies selected by the user."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Triage social replies
@@ -71,9 +71,11 @@ Deduplicate by platform, account and native item ID. Check parent context and ex
 
 ## Send a selected reply
 
-Keep drafting, sending and moderation distinct. Send only the approved wording to the identified account and thread. For a comment reply use **Reply to comment** with the actual post, account, and comment/parent identifiers required by that platform. Without the parent ID, a reply can become a top-level comment. For **Reply to a mention**, the published write supports Instagram: use `mediaId` plus `commentId` for a comment mention, or only `mediaId` for a caption mention. Other readable mentions can still receive a draft for manual handling.
+For a comment reply, verify the parent comment on the intended post. A missing parent ID can create a top-level comment. For an Instagram mention, use `mediaId` and `commentId` for a comment mention, or `mediaId` alone for a caption mention. Keep replies to other readable mentions as drafts when a write is unsupported. Re-read a stale thread before approval to catch an existing response.
 
-Re-read before sending if the queue is stale or another teammate may already have answered. Use an idempotency key where exposed. After an ambiguous write, inspect the thread first; a missing reply in a cached result is inconclusive. Return the sent ID or pending outcome alongside items still awaiting approval.
+**Immediately before Reply to comment or Reply to a mention**, show the user the operation, platform, account name and `accountId`, post or thread link and native ID, applicable `commentId`/parent ID or `mediaId`, and exact final reply text. Wait for explicit approval of that destination and wording. Send only the approved reply using those identifiers. If the wording, target or operation changes, or a refreshed thread shows the item was already answered, stop and present the updated situation for a new decision.
+
+Use an idempotency key where exposed. After an ambiguous write, inspect the thread for the original reply before considering another send. A missing reply in a cached result is inconclusive. Return the sent ID or pending outcome.
 
 ## Operation references
 

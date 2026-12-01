@@ -3,7 +3,7 @@ name: publish-social-posts
 description: "Publish or schedule approved social content to specified connected accounts. Validate each target, track delivery, and return per-account receipts or actionable failures for immediate and scheduled posts."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Publish or schedule approved social posts
@@ -59,9 +59,13 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 
 ## Bind the publication to the user's request
 
-Resolve the profile and destination account IDs. Preserve the authorized copy, media and platform overrides. For a schedule resolve the calendar date, local time, and IANA time zone; clarify an ambiguous daylight-saving time. For queue placement use the live queue schema and show the resolved slot. Honor authorization already given for the exact action. If the user only asked for a preview, or an account, content or time is unresolved, return the proposed payload before submitting.
+Resolve the profile and destination account IDs, final copy, media, and platform overrides. For a schedule, resolve the date, local time, and IANA time zone, including any daylight-saving ambiguity. For queue placement, obtain the exact slot. Return a preview if the user requests one or any required field is unresolved.
 
-Validate the actual publication shape with **Validate a post**. Budget the exact targets, including X's text-URL pricing when applicable. For new content use **Create a post** with `publishNow=true` or `scheduledFor` and `timezone` as appropriate. Preserve the same idempotency key for the same create intent when the interface exposes it. To publish or schedule an existing draft, first fetch its current state and **Update a post** using that post's ID. Creating a copy can deliver the same content twice.
+Validate the publication payload and quote the exact call. For an update, first read the existing draft and use its post ID. For a retry, reconcile the post and determine the exact failed accounts the operation will retry.
+
+**Immediately before Create a post, Update a post, or Retry failed platforms**, present the final plan for explicit approval. Give one row per destination with the operation, profile, platform, account name and `accountId`, existing post ID when applicable, exact final text, media IDs or URLs in order, platform overrides, and either “publish now” or the exact scheduled date, time and zone. A single approval may cover all identified rows. Submit only the rows the user explicitly approves, with the values shown. If the API would also retry an unapproved account, stop. If any bound value changes during validation, refresh or reconciliation, present the revised plan and obtain fresh approval for the affected rows before writing.
+
+Use **Create a post** for new content, with `publishNow=true` or `scheduledFor` and `timezone` as applicable. Preserve the same idempotency key for the same create intent when the interface exposes it. Use **Update a post** on the approved existing draft to prevent duplicate delivery.
 
 ## Reconcile each destination
 
