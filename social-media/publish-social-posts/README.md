@@ -38,51 +38,14 @@ with the historical average engagement and post count behind the choice when ava
 If an account has too little history, label its proposed time as a test.
 
 Validate each post. Show me one charcoal AIsa preview with three side-by-side cards.
-Give each a platform logo and name, the exact copy, its proposed time, and the reason
-for that time.
+In each card’s name pill, place the platform logo to the left of its name and center
+them vertically on the same row. Show the exact copy, proposed time, and reason for it.
 
 After I approve, schedule each ready post for its own time. Return the AIsa post ID
 and scheduling status for each platform, plus the actual AIsa cost in USD or “unavailable.”
 ```
 
 ![Three draft posts for the same Moon watch. X and LinkedIn passed validation with separate test times. Instagram has a photo placeholder and needs a connected account.](assets/moon-watch-publication-preview-2026-12-01.png)
-
-### What the preview returned
-
-AIsa validated the X and LinkedIn copy and their **different scheduled times in one request**, with zero issues. Instagram’s preflight flagged the missing account ID. The photo is a placeholder until the club supplies an approved image, at which point the editor can write its alt text. All three posts are awaiting approval or inputs. **Nothing was scheduled** and no post IDs were issued.
-
-| Platform | Proposed time in New York (EST) | Why test this time? |
-| --- | --- | --- |
-| X | Thu, Dec 3, 2026 at 11:00 p.m. | The Friday 04:00 UTC slot averaged 7 likes plus replies from one post. The other observed slot averaged 4 from one post. |
-| LinkedIn | Sat, Dec 5, 2026 at 6:00 a.m. | The Saturday 11:00 UTC slot averaged 3 reactions plus comments from one post. The other observed slot had 0 from one post. |
-| Instagram | Sun, Dec 6, 2026 at 5:00 p.m. · draft only | An editorial test ahead of an evening activity. No account was connected, so no audience history was available. |
-
-AIsa’s best-time endpoint could not quote the analytics read in this run. For the two connected accounts, the preview instead used one public feed page each, retrieved December 1. Of 20 X posts and 11 LinkedIn posts returned, two original posts per platform fell in June–November 2026 and had complete counts. The averages above group those posts by UTC weekday and hour. One post per slot is enough to suggest a test, but too little to establish a peak.
-
-<details>
-<summary>Read the exact preview copy</summary>
-
-**X**
-
-Take the Moon challenge: step outside with binoculars this week. Look along the line between light and dark. Which crater rim can you pick out? https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/
-
-**LinkedIn**
-
-Educators and club organizers, try a five-minute Moon watch with your group this week.
-
-1. Bring binoculars outside when the Moon is visible.
-2. Find the line between sunlight and shadow.
-3. Ask everyone to sketch one crater rim and compare what they saw.
-
-https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/
-
-**Instagram**
-
-Look at the Moon through binoculars this week and follow the line between sunlight and shadow. Long shadows bring crater rims into view. Which detail would you sketch first?
-
-</details>
-
-**Actual AIsa cost for the full preview was unavailable.** Itemized charges totaled $0.0095: $0.005 for drafting, $0.003 for the public X history, $0.0015 for the public LinkedIn history, and $0.00 for the source read. The connected-account and validation responses omitted settled costs. [NASA observing guide](https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/)
 
 <details>
 <summary>How we chose this example</summary>
