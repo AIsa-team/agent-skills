@@ -4,11 +4,13 @@ Explain what changed on a social channel, show the comparison behind the headlin
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/report-social-performance
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/report-social-performance` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/report-social-performance` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 These examples use channel owners’ published reporting. For your own AIsa-connected profile, ask for inclusive UTC dates, a previous-period comparison, and the dashboard’s last sync. Activity earned during a period and lifetime totals on posts published during that period answer different questions.
 
@@ -74,4 +76,4 @@ We checked 28 candidate phrases for this workflow using U.S. English Google Sear
 
 - [AIsa Social analytics dashboard](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_analytics_dashboard)
 - [Daily aggregated metrics](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_analytics_daily_metrics)
-- [Connect an agent to AIsa](https://aisa.one/docs/agent-quickstart)
+- [Connect your agent to AIsa](https://aisa.one/connect)

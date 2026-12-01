@@ -4,11 +4,13 @@ Find the question that needs an answer, route product feedback to its owner, and
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/triage-social-replies
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/triage-social-replies` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/triage-social-replies` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 The examples use public comments and parent posts. A connected inbox can also supply account-scoped threads and mentions. Public search covers only the returned page. Recheck the live thread and get approval for the target and wording before sending any response.
 

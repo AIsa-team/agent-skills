@@ -4,11 +4,13 @@ Compare public accounts side by side to see who posts what, how audiences respon
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/benchmark-social-accounts
 ```
 
-To try an unpublished checkout, run `npx skills add ./social-media/benchmark-social-accounts` from the repository root. Then paste any prompt below into your agent. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+To try an unpublished checkout, run `npx skills add ./social-media/benchmark-social-accounts` from the repository root. Then paste any prompt below into your agent. [Connect your agent to AIsa](https://aisa.one/connect)
 
 The screenshots show results from November 30, 2026. The cost below each one is the actual charge for the AIsa reads used in that comparison.
 
@@ -73,5 +75,5 @@ We checked 50 phrases related to public account benchmarking in U.S. English Goo
 ## Related AIsa pages
 
 - [Explore public social data and supported platforms](https://aisa.one/products/social)
-- [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+- [Connect your agent to AIsa](https://aisa.one/connect)
 - [Check how AIsa prices and bills API calls](https://aisa.one/docs/guides/pricing)

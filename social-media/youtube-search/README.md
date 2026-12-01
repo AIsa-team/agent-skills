@@ -4,11 +4,13 @@ Find a video from a half-remembered detail, see how creators frame a topic, or b
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/youtube-search
 ```
 
-To try the version in this checkout, run `npx skills add ./social-media/youtube-search` from the repository root. Sign in to AIsa through your agent, then paste a prompt below. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+To try the version in this checkout, run `npx skills add ./social-media/youtube-search` from the repository root. Sign in to AIsa through your agent, then paste a prompt below. [Connect your agent to AIsa](https://aisa.one/connect)
 
 The cards show U.S. English YouTube results retrieved on November 30, 2026. Each example used one search page. Ranks and cumulative view counts can change.
 
@@ -74,5 +76,5 @@ We checked 50 phrases about finding YouTube videos, channels and playlists or re
 
 - [Search YouTube videos with AIsa](https://aisa.one/docs/api-reference/search/get_youtube-search)
 - [Explore AIsa’s public social data](https://aisa.one/products/social)
-- [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+- [Connect your agent to AIsa](https://aisa.one/connect)
 - [Understand AIsa pricing](https://aisa.one/docs/guides/pricing)

@@ -4,11 +4,13 @@ Find people who describe a need in their own words on X. Your agent returns date
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/find-social-conversations
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/find-social-conversations` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/find-social-conversations` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 The cards use the first page of each English-language X search, retrieved December 1, 2026. The returned page sizes varied. Each search had more pages available.
 

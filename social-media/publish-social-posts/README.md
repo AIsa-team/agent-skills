@@ -4,11 +4,13 @@ Schedule an approved post, publish it to selected accounts, and track delivery b
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/publish-social-posts
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/publish-social-posts` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/publish-social-posts` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 All three examples use a community astronomy club’s sample campaign for NASA’s September 10, 2027 event. The cards show actual validator responses. A scheduling receipt requires a separate submission, and delivery requires a platform confirmation. [Public event brief](https://science.nasa.gov/moon/observe-the-moon-night/overview/)
 

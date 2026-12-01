@@ -4,11 +4,13 @@ Turn a page of customer reviews into a location brief, a reply draft, or a list 
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/manage-location-reviews
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/manage-location-reviews` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/manage-location-reviews` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 These examples use public Google Maps reviews for two Tate galleries. In your own connected Google Business Profile or Facebook Page, the skill can also filter the unanswered queue and recheck a review before sending an approved reply. A public page alone cannot establish the inbox reply state.
 

@@ -4,11 +4,13 @@ Turn one brief into platform-specific copy, an asset brief, or an editorial cale
 
 ## Add the skill to your agent
 
+Run this from your project with Node.js 22.20 or later. To target Codex, append `--agent codex`. For Claude Code, append `--agent claude-code`.
+
 ```sh
 npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/prepare-social-posts
 ```
 
-From a checkout that contains this skill, run `npx skills add ./social-media/prepare-social-posts` at the repository root. [Connect your agent to AIsa](https://aisa.one/docs/agent-quickstart)
+From a checkout that contains this skill, run `npx skills add ./social-media/prepare-social-posts` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
 These are independent astronomy-club drafts based on NASA’s public observing guides. Each example used AIsa to read one source and generate copy. The displayed drafts have been edited against that source. No channel connection is needed for this copy-only workflow.
 
