@@ -1,9 +1,9 @@
 ---
 name: report-social-performance
-description: "Explain performance changes on owned social profiles across comparable periods. Return a weekly or campaign report with observed metric changes, top posts, data freshness, and experiments to run next."
+description: "Report performance changes across comparable periods using connected social analytics or public Instagram posts. Compare engagement, identify standout posts, and suggest measurable content tests."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Report social performance
@@ -57,7 +57,13 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 - `429`: rate limited. Wait and retry with backoff. Details: https://aisa.one/docs/api-reference/rate-limits
 <!-- aisa-rules:end -->
 
-## Fetch a comparable window
+## Report from public Instagram posts
+
+For a public Instagram account report, use AIsa’s public profile and user-post reads with the handles supplied. No Instagram connection is needed. Record each profile’s follower count and retrieval date. Page back through both posting windows, checking publication timestamps so an old pinned post does not end pagination early. Deduplicate by media ID or shortcode, count a carousel once, and match the primary author to the account. Disclose partial pages or date coverage.
+
+When reporting a follower-based engagement rate, divide each post’s visible likes plus comments by that account’s positive follower snapshot and multiply by 100. Exclude missing or hidden counts. For each account and period, report the median, usable post count and change in percentage points. Link a standout post. These are cumulative counters on posts published in each window. Reach, saves and unique accounts engaged require owner-authorized data.
+
+## Report from connected analytics
 
 Resolve the connected brand profile and requested platforms. Use **Get an analytics dashboard** with explicit `profileId`, inclusive UTC dates `fromDate` and `toDate`, and `compare=previous_period`. Request a small `topPosts` count. Preserve returned date ranges, platform scope, and `dataAsOf`. The dashboard accepts a profile and platform filter. Use a documented account-scoped operation when the user requests a single account among several of the same platform; do not attribute a profile total to that account.
 
