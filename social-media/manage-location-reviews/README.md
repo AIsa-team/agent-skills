@@ -27,8 +27,6 @@ with orange accents. Include the source and actual AIsa cost in USD, or “unava
 
 ![Of 10 Tate Modern reviews, seven had five stars, three had four stars and one contained text.](assets/tate-modern-reviews-2026-12-01.png)
 
-The place lookup cost $0.003 and the review page cost $0.00015. The visitor wrote in Dutch. The card paraphrases their experience in English. [Read the visitor’s review](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkMlpubGpSbTFETkRNMVEwbEtSbFpJWDA4M2NVRRAB!2m1!1s0x0:0x1ffc6f23e06b9be7!3m1!1s2@1:CAIQACodChtycF9oOld2ZnljRm1DNDM1Q0lKRlZIX083cUE%7C%7C?hl=en)
-
 ## Draft a Google Business review reply
 
 Give a location manager a reply that addresses what the visitor personally experienced.
@@ -43,8 +41,6 @@ charcoal AIsa card with orange accents. Include the source and actual AIsa cost 
 
 ![A four-star Tate Lates reviewer enjoyed the event and relayed secondhand queue concerns. The draft thanks them and routes the feedback.](assets/tate-britain-draft-2026-12-01.png)
 
-The place lookup cost $0.003 and the review page cost $0.00015. Check the connected inbox before replying. [Read the Tate Lates review](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tad1h6RlZZVmRGYzJkdFNGTnhSa1UzZDFONE5tYxAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkZwXzFVYVdFc2dtSFNxRkU3d1N4Nmc%7C%7C?hl=en)
-
 ## Manage recurring feedback across locations
 
 Decide which finding belongs with one gallery and which spans both.
@@ -58,15 +54,6 @@ the source and actual AIsa cost in USD, or “unavailable”.
 ```
 
 ![Five of 20 reviews contained text. Free admission came up at both sites and Turner in two Tate Britain reviews.](assets/tate-location-themes-2026-12-01.png)
-
-No additional AIsa calls. Both saved location lookups and review pages together cost $0.00630. [Tate Modern](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkMlpubGpSbTFETkRNMVEwbEtSbFpJWDA4M2NVRRAB!2m1!1s0x0:0x1ffc6f23e06b9be7!3m1!1s2@1:CAIQACodChtycF9oOld2ZnljRm1DNDM1Q0lKRlZIX083cUE%7C%7C?hl=en) · [Free admission and Turner](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWRlV6bEdlbU5tYVdGdFMzZDViR05tVUhJNVQxRRAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkVFUzlGemNmaWFtS3d5bGNmUHI5T1E%7C%7C?hl=en) · [Turner collection](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkb09XaDRibkJIYzB4aVFXOWtjbGxPZUVwTk4wRRAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOldoOWh4bnBHc0xiQW9kcllOeEpNN0E%7C%7C?hl=en) · [Tate Lates](https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tad1h6RlZZVmRGYzJkdFNGTnhSa1UzZDFONE5tYxAB!2m1!1s0x0:0xf51fd991541028a0!3m1!1s2@1:CAIQACodChtycF9oOkZwXzFVYVdFc2dtSFNxRkU3d1N4Nmc%7C%7C?hl=en)
-
-<details>
-<summary>How we chose these examples</summary>
-
-We checked 26 candidate phrases for this workflow using U.S. English Google Search. The highest estimated average monthly volumes were “google reviews” (368,000), “google business reviews” (5,400), “review management” (2,400). The figures cover November 2025 through October 2026. Google can group close variants. The keyword lookup cost $0.09, separate from the example costs. [DataForSEO search volume](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) · [Google historical metrics](https://developers.google.com/google-ads/api/docs/keyword-planning/generate-historical-metrics)
-
-</details>
 
 ## Related AIsa pages
 

@@ -1,9 +1,9 @@
 ---
 name: improve-youtube-retention
-description: "Analyze where viewers drop off or rewatch a video on their own YouTube channel. Align a retention curve with available timed captions and recommend timestamped edits with a way to measure each change."
+description: "Plan a YouTube video from the structure of widely watched videos in the same category, or use your own channel’s retention curve and timed captions to choose timestamped edits to test."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Improve YouTube retention
@@ -57,7 +57,15 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 - `429`: rate limited. Wait and retry with backoff. Details: https://aisa.one/docs/api-reference/rate-limits
 <!-- aisa-rules:end -->
 
-## Get the evidence
+## Plan a video from public examples
+
+When the user is planning a video, use the topic, audience, format and target runtime in their brief. Public research can begin without an owned account. Search YouTube in the relevant language and market. Define what qualifies as a peer and what “high performing” means for this request. For example, compare cumulative public views among same-format, similar-length results on a specified page, with one upload per creator. Keep the query, snapshot date, eligible count, ranking metric and actual runtime visible. Cumulative views favor older uploads. A request about recent traction calls for a comparable publication window or dated view changes.
+
+Inspect timestamped public chapters, accessible timed captions, or supplied footage for the selected videos. Link the timestamps behind observations such as when a demonstration starts, how the creator orders steps, or when the first example gives way to advanced material. Chapter labels support claims about topic and sequence. Claims about delivery, visuals or a specific spoken hook need corresponding footage or captions. If a video lacks usable timing evidence, report the gap and identify any replacement in the ranking.
+
+Translate the evidence into an original filming outline for the user’s own audience and runtime. Give each segment a time range, a viewer question or payoff, and a concrete action to film. Identify which choices recur in the sample and which are your proposed edits. Public views and chapters do not measure retention. Offer a test the creator can run after publishing, such as comparing 30-second retention against comparable videos on their own channel.
+
+## Get the evidence for an owned video
 
 Resolve the owned YouTube account and video ID. Use **Get YouTube video retention curve** for that pair and requested period. This requires the YouTube analytics read scope. Preserve `durationSeconds`, the returned range, `scopeStatus`, `provisionalSince` and any note. A sparse or empty curve can reflect low volume or processing delay. Report that limitation before inferring a drop.
 
@@ -71,5 +79,6 @@ Deliver a timestamped edit list with the observed drop or rise, a caption excerp
 
 ## Operation references
 
+- [Search public YouTube videos](https://aisa.one/docs/api-reference/search/get_youtube-search)
 - [Get YouTube video retention curve](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_analytics_youtube__5a9837)
 - [Get a YouTube video transcript](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_accounts_accountid_74e10b)

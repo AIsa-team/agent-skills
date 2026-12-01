@@ -1,9 +1,9 @@
 ---
 name: manage-location-reviews
-description: "Find unanswered reviews on connected Google Business Profiles and Facebook Pages. Group issues by location, identify recurring service problems, draft replies, and post selected responses with authorization."
+description: "Analyze public Google Maps reviews by location or triage unanswered reviews on connected Google Business Profiles and Facebook Pages. Draft responses and send selected replies with authorization."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Manage location reviews
@@ -57,7 +57,13 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 - `429`: rate limited. Wait and retry with backoff. Details: https://aisa.one/docs/api-reference/rate-limits
 <!-- aisa-rules:end -->
 
-## Build the location queue
+## Analyze public location reviews
+
+For public research, resolve each named place against its address and city, then use its stable place identifier in a public Google Maps review read. Check the returned sort order before labeling a page as newest. Record the date range, sample size, and number of reviews with written feedback. Summarize ratings across the full sample and count distinct written reviews for each theme. Link representative reviews, preserve attribution for secondhand claims, and disclose incomplete coverage.
+
+Public reviews can support a reply draft. An omitted owner response does not establish the state of the business inbox. Use the connected workflow when the user requests an unanswered queue or wants to send a response.
+
+## Build the connected location queue
 
 Resolve the selected locations or Pages to connected accounts. Fetch **List reviews** with appropriate account/profile filters, `hasReply=false` for an unanswered queue, and bounded pages. To characterize all reviews, fetch that population separately and label it. Keep the complete review ID, platform, account ID and returned location ID/name. A Google account can span locations. For Facebook use the Page as the grouping unit unless a verified business mapping gives a more specific location.
 

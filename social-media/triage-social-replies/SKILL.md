@@ -1,9 +1,9 @@
 ---
 name: triage-social-replies
-description: "Prioritize inbound comments and mentions on connected social accounts, draft context-aware responses, and send only the replies selected by the user. Use for a community or support reply queue."
+description: "Investigate product feedback and unmet needs in public X replies, or prioritize inbound comments and mentions on connected social accounts. Draft responses and send only the replies selected by the user."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Triage social replies
@@ -57,7 +57,13 @@ The settled cost of a direct HTTP call is reported by the response header `X-AIS
 - `429`: rate limited. Wait and retry with backoff. Details: https://aisa.one/docs/api-reference/rate-limits
 <!-- aisa-rules:end -->
 
-## Assemble the queue
+## Research public replies on X
+
+For public product research, use AIsa’s X advanced search and public thread reads. Search names, handles, the user’s dates and job-specific terms. Confirm each result is a reply in the requested language. Resolve ambiguous brand names from the conversation. Read the parent and available follow-ups before counting an issue. Record whether the author fixed it, used a workaround, switched tools, or only asked a question.
+
+Count distinct reporters for each issue and show replies reviewed per product. Count a cross-product reply once in the combined total. Keep original posts outside the reply denominator. Link the strongest evidence and report missing context or thin samples. For a product team, prioritize by blocked task, urgency and corroboration. For market research, name the customer group, evidence that existing features solve the problem, and a small test. A public thread supports research and drafting. Use the connected workflow below for sending.
+
+## Assemble the connected inbox queue
 
 Resolve the requested brand/profile and reporting window. Use **List commented posts** scoped to the intended accounts, then **Get post comments** with both post and account IDs for threads worth inspecting. The list gives counts, not the conversation text. Gather **List mentions** for supported connected accounts (seven-day window, Inbox add-on). Include coverage, stale or missing content, skipped accounts, cursor limits and partial errors. An empty or cached feed is insufficient evidence that everything was answered.
 

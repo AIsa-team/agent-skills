@@ -12,63 +12,55 @@ npx skills add https://github.com/AIsa-team/agent-skills/tree/main/social-media/
 
 From a checkout that contains this skill, run `npx skills add ./social-media/triage-social-replies` at the repository root. [Connect your agent to AIsa](https://aisa.one/connect)
 
-The examples use public comments and parent posts. A connected inbox can also supply account-scoped threads and mentions. Public search covers only the returned page. Recheck the live thread and get approval for the target and wording before sending any response.
+These examples use public X replies and their parent posts. A connected inbox can also supply account-scoped threads and mentions. Recheck the live thread and get approval for the target and wording before sending any response.
 
-## Find the Instagram comment that needs an answer
+## Meta Business Suite not working? Triage scheduling complaints on X
 
-Pick out a concrete question in a thread full of reactions.
-
-```text
-Use triage-social-replies on Channel 4’s Jonnie Peacock Reel
-(https://www.instagram.com/reel/C_clmGQMttK/). Read one page of top public comments. Show
-how many you reviewed, pick a factual question for the sports editor and draft a reply
-using the Diamond League’s official format guide. Render one charcoal AIsa card with
-orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
-```
-
-![One of 14 top comments asked what the Diamond League is. The suggested reply explains the series and its final.](assets/instagram-comment-queue-2026-12-01.png)
-
-The AIsa comment page cost $0.042. Selected comment ID `17996125406688142`. [Original Reel and comments](https://www.instagram.com/reel/C_clmGQMttK/) · [Diamond League format](https://www.diamondleague.com/about/rules-format/)
-
-## Triage social media comments for customer support
-
-Separate an open product question from a concern the same person has already corrected.
+**Which scheduling problem should the product team investigate first?** The clearest reply thread points to the time it took one creator to set up their first automated Instagram Reel. The creator later confirmed that auto-posting worked.
 
 ```text
-Use triage-social-replies on one page of public English replies to @firefox on X. In the
-VPN discussions, identify one question about the allowance and check whether a user
-followed up on an authenticity concern. Read the parent posts and draft only the useful
-reply. For the archived example, use https://x.com/i/status/2125656007825117360 and
-https://x.com/i/status/2127554988649873451. Render one charcoal AIsa card with orange
-accents. Include the source and actual AIsa cost in USD, or “unavailable”.
+Use triage-social-replies to answer a product team’s question: When people say Meta
+Business Suite isn’t working, which scheduling problems should we investigate first?
+
+Review up to 60 public English-language replies on X from the past 30 days about
+scheduling Facebook or Instagram posts in Meta Business Suite. Read the parent post
+and any follow-up so a problem the user already solved is marked accurately.
+
+Rank up to three issues by what users were unable to do, how time-sensitive it was,
+and how many distinct people reported it. For each, link the clearest reply, quote
+the words that show the impact, and give the product team one concrete next step.
+Flag any suspected cause that still needs verification.
+
+Render one charcoal AIsa card with orange accents. Show the review dates, number
+of replies reviewed, and actual AIsa cost in USD, or “unavailable.”
 ```
 
-![The monthly VPN allowance question merits a factual reply. A different commenter had already corrected their concern about the ad.](assets/firefox-support-queue-2026-12-01.png)
+[![Meta Business Suite scheduling triage. Across 26 replies, one creator confirmed auto-posting worked after a lengthy setup. A separate original post reported a desktop scheduling error.](assets/meta-business-suite-scheduling-triage-2026-12-01.png)](assets/meta-business-suite-scheduling-triage-2026-12-01.pdf)
 
-AIsa charged $0.003 for the search and $0.00030 for two parent lookups. [Allowance question](https://x.com/i/status/2125656007825117360) · [Initial concern](https://x.com/i/status/2127554988649873451) · [Follow-up](https://x.com/i/status/2127555691673952465) · [Mozilla’s official answer](https://support.mozilla.org/en-US/kb/built-in-vpn)
+## Hootsuite alternatives for teams scheduling client posts
 
-## Separate moderation decisions from product feedback
-
-Preserve actionable criticism even when another reply in the conversation needs policy review.
+**What would make a small team switch scheduling tools?** Two people managing client work built scheduling into their own tools. The opportunity to test is whether a team can take an approved post from a client brief to the right social account without reopening the brief and scheduler side by side.
 
 ```text
-Use triage-social-replies on these two public replies to Firefox’s mascot announcement:
-https://x.com/i/status/2126367540993466495 and https://x.com/i/status/2125634158185619628.
-Read the parent, route the redesign feedback and flag any conduct issue for a human. Give
-one optional reply draft. Leave the thread untouched. Render one charcoal AIsa card with
-orange accents. Include the source and actual AIsa cost in USD, or “unavailable”.
+Use triage-social-replies to help me decide what to build for people looking for a
+Hootsuite alternative. Compare public feedback about Hootsuite, Buffer, and Sprout Social.
+
+For each product, review up to 30 public English-language replies on X from the past
+60 days about planning, approving, or publishing posts. Look for a person describing a
+specific job they struggled to finish and what they did next. Give more weight to
+someone who tried a workaround, paid for another tool, or switched. Read the parent
+and follow-up before counting a report.
+
+Recommend one customer group and one problem worth testing. Show how many distinct
+people described it for each product, link the strongest replies, and include any
+evidence that an existing feature already solves it. Propose one small test with
+those users. If the evidence is thin, say what you’d need to learn before building.
+
+Render one charcoal AIsa card with orange accents. Show the dates, replies reviewed
+per product, and actual AIsa cost in USD, or “unavailable.”
 ```
 
-![Two critical replies on the mascot thread were routed separately to product feedback and human moderation.](assets/firefox-moderation-review-2026-12-01.png)
-
-The saved reply page came from the preceding example. The additional AIsa parent lookup cost $0.00015. [Parent post](https://x.com/firefox/status/2119847213828579413) · [Product feedback](https://x.com/i/status/2126367540993466495) · [Reply for review](https://x.com/i/status/2125634158185619628)
-
-<details>
-<summary>How we chose these examples</summary>
-
-We checked 28 candidate phrases for this workflow using U.S. English Google Search. The highest estimated average monthly volumes were “instagram comments” (8,100), “social media comments” (720), “social media moderation” (590). “Twitter customer service” tied with “social media moderation” at 590. The second example also covers customer service on X. The figures cover November 2025 through October 2026. Google can group close variants. The keyword lookup cost $0.09, separate from the example costs. [DataForSEO search volume](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) · [Google historical metrics](https://developers.google.com/google-ads/api/docs/keyword-planning/generate-historical-metrics)
-
-</details>
+[![Public X replies about Hootsuite alternatives. Two Buffer users built scheduling into tools for client work. The Hootsuite and Sprout Social samples yielded no firsthand reports of that specific workaround.](assets/hootsuite-alternatives-client-scheduling-2026-12-01.png)](assets/hootsuite-alternatives-client-scheduling-2026-12-01.pdf)
 
 ## Related AIsa pages
 

@@ -30,8 +30,6 @@ card with orange accents. Include the source and actual AIsa cost in USD, or
 
 ![X and LinkedIn drafts invite readers to observe from home or with a group on September 10, 2027.](assets/moon-night-captions-2026-12-01.png)
 
-The date and participation options come from the event organizer. AIsa charged $0.005 for writing and $0.00 for the source read. [NASA event overview](https://science.nasa.gov/moon/observe-the-moon-night/overview/)
-
 ## Generate an Instagram caption with an asset brief
 
 Make the caption useful on its own and give the photo editor a specific assignment.
@@ -46,8 +44,6 @@ orange accents. Include the source and actual AIsa cost in USD, or “unavailabl
 ```
 
 ![The Instagram draft explains how shadows reveal crater rims and asks readers to save the tip.](assets/moon-crater-instagram-2026-12-01.png)
-
-AIsa charged $0.005 for writing and $0.00 for the source read. The caption follows NASA’s guidance on viewing surface relief. [NASA Moon Viewing Tips](https://science.nasa.gov/moon/viewing-tips/)
 
 ## Build a three-day social media content calendar
 
@@ -73,15 +69,6 @@ Put the source and actual AIsa cost in USD, or “unavailable”, in a shared fo
 ```
 
 ![Three draft cards side by side. Each has a platform logo and name above a media placeholder and caption. Instagram invites a sky photo, Facebook a Moon sketch, and TikTok a binocular comparison video.](assets/moon-observing-calendar-2026-12-01.png)
-
-AIsa charged $0.005 for the three captions and $0.00 for the source read. [NASA observing activities](https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/)
-
-<details>
-<summary>How we chose these examples</summary>
-
-We checked 26 candidate phrases for this workflow using U.S. English Google Search. The highest estimated average monthly volumes were “social media captions” (3,600), “instagram caption generator” (2,900), “social media content calendar” (1,900). The calendar, post-template and content-creation terms tied at 1,900. We chose the calendar to illustrate a multi-day handoff. The figures cover November 2025 through October 2026. Google can group close variants. The keyword lookup cost $0.09, separate from the example costs. [DataForSEO search volume](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) · [Google historical metrics](https://developers.google.com/google-ads/api/docs/keyword-planning/generate-historical-metrics)
-
-</details>
 
 ## Related AIsa pages
 

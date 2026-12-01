@@ -28,8 +28,6 @@ include dates and report the actual AIsa cost on a charcoal card with orange acc
 
 ![Needs an easier-to-press, lower-profile replacement for a failing keyboard. Wants a mechanical keyboard that makes less noise.](assets/keyboard-recommendations-2026-12-01.png)
 
-**Actual AIsa cost was $0.0015.** [@PotariVT’s post](https://x.com/PotariVT/status/2125110058174329210) · [@FukooLoverr’s post](https://x.com/FukooLoverr/status/2119221978607370360)
-
 ## Social listening tools
 
 What stood out to someone actually comparing listening tools? Separate a buyer’s account from vendor promotion.
@@ -45,8 +43,6 @@ card with orange accents.
 
 ![A buyer comparing Octolens and Buska noticed nearly identical customer-logo layouts. Offer dated links to each vendor’s customer evidence and coverage terms. The similar layouts alone do not establish a business relationship.](assets/listening-tool-shortlist-2026-12-01.png)
 
-**Actual AIsa cost was $0.0030.** [@BenjaminHouy’s post](https://x.com/BenjaminHouy/status/2090070958333735254)
-
 ## Social listening
 
 Which comments about Bluesky describe an actionable need? Check which product the author wants to change.
@@ -60,15 +56,6 @@ dates and report the actual AIsa cost on a charcoal card with orange accents.
 ```
 
 ![@iHideOutOnX wanted to bring existing followers to Bluesky. @Shanemychal cited Bluesky as the example of list-based blocking they wanted elsewhere.](assets/bluesky-feedback-2026-12-01.png)
-
-**Actual AIsa cost was $0.0030.** [@iHideOutOnX’s post](https://x.com/iHideOutOnX/status/2126949939875877204) · [@Shanemychal’s post](https://x.com/Shanemychal/status/2126524167109451849)
-
-<details>
-<summary>How we chose these examples</summary>
-
-We checked 30 candidate phrases for this workflow using U.S. English Google Search. The highest estimated average monthly volumes were “twitter advanced search” (18,100), “social listening tools” (3,600), “social listening” (1,900). “Social media listening” also received 1,900. The figures cover November 2025 through October 2026. Google can group close variants. The keyword lookup cost $0.09, separate from the example costs. [DataForSEO search volume](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) · [Google historical metrics](https://developers.google.com/google-ads/api/docs/keyword-planning/generate-historical-metrics)
-
-</details>
 
 ## Related AIsa pages
 

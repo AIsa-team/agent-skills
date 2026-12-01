@@ -47,13 +47,6 @@ and scheduling status for each platform, plus the actual AIsa cost in USD or “
 
 ![Moon watch schedule preview. X passed validation for Thursday at 11 p.m. EST and LinkedIn for Saturday at 6 a.m. EST. Instagram remains a draft awaiting a connected account and an approved photo.](assets/moon-watch-platform-schedule-2026-12-01.png)
 
-<details>
-<summary>How we chose this example</summary>
-
-We checked 26 candidate phrases using U.S. English Google Search estimates for November 2025 through October 2026. “Social media scheduler” averaged 135,000 searches per month, “how to schedule Instagram posts” averaged 9,900, and “schedule Instagram posts” averaged 6,600. “Instagram post scheduler” also averaged 6,600. These overlapping searches informed one workflow that covers platform-specific copy, timing, and Instagram’s media requirement. The keyword lookup cost $0.09, separate from the preview. [DataForSEO search volume](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) · [Google historical metrics](https://developers.google.com/google-ads/api/docs/keyword-planning/generate-historical-metrics)
-
-</details>
-
 ## Related AIsa pages
 
 - [Find the best times to post](https://aisa.one/docs/api-reference/aisa-social/get_aisa_social_apis_v1_social_analytics_best_time)
