@@ -45,6 +45,51 @@
       "slug": "network-automation",
       "path": "AIsa-connect/network-automation/SKILL.md",
       "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/network-automation/SKILL.md"
+    },
+    {
+      "slug": "supply-chain-management",
+      "path": "AIsa-connect/supply-chain-management/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/supply-chain-management/SKILL.md"
+    },
+    {
+      "slug": "ecommerce-operations",
+      "path": "AIsa-connect/ecommerce-operations/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/ecommerce-operations/SKILL.md"
+    },
+    {
+      "slug": "team-communication",
+      "path": "AIsa-connect/team-communication/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/team-communication/SKILL.md"
+    },
+    {
+      "slug": "project-management",
+      "path": "AIsa-connect/project-management/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/project-management/SKILL.md"
+    },
+    {
+      "slug": "pipeline-management",
+      "path": "AIsa-connect/pipeline-management/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/pipeline-management/SKILL.md"
+    },
+    {
+      "slug": "outbound-sales",
+      "path": "AIsa-connect/outbound-sales/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/outbound-sales/SKILL.md"
+    },
+    {
+      "slug": "seo-automation",
+      "path": "AIsa-connect/seo-automation/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/seo-automation/SKILL.md"
+    },
+    {
+      "slug": "social-media-marketing",
+      "path": "AIsa-connect/social-media-marketing/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/social-media-marketing/SKILL.md"
+    },
+    {
+      "slug": "recruiting",
+      "path": "AIsa-connect/recruiting/SKILL.md",
+      "url": "https://github.com/AIsa-team/agent-skills/blob/main/AIsa-connect/recruiting/SKILL.md"
     }
   ]
 }

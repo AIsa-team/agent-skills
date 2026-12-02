@@ -311,5 +311,13 @@
     "paths": [
       "^/apis/v1/social/"
     ]
+  },
+  "aisa-connect-catalog": {
+    "type": "json",
+    "url": "https://connector.oomol.com/public/v1/apps?locale=en"
+  },
+  "aisa-unified-accounts": {
+    "type": "docs",
+    "url": "https://aisa.one/docs/resources/unified-apis.md"
   }
 }
