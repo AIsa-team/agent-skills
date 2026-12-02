@@ -304,5 +304,12 @@
   "creator-fake-view-reference": {
     "type": "docs",
     "url": "https://aisa.one/docs/api-reference/tikhub/get_tikhub-tiktok-analytics-detect_fake_views.md"
+  },
+  "aisa-social-provider": {
+    "type": "openapi",
+    "url": "https://aisa.one/docs/openapi-public/aisa-social.json",
+    "paths": [
+      "^/apis/v1/social/"
+    ]
   }
 }

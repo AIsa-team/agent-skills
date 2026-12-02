@@ -13,7 +13,7 @@ self-contained skill:
 - `platform/` — generic AIsa CLI/MCP Skill
 - `financial/` — market data, stock research, portfolios, prediction markets
 - `search-research/` — web, academic, Tavily, Perplexity, recent research
-- `social-media/` — Twitter/X and YouTube workflows
+- `social-media/` — social research, publishing, community management, and analytics
 - `ai-models/` — provider setup and LLM routing
 - `marketing/` — SEO and creator discovery
 - `e-commerce/` — product selection, pricing, tracking, and product content production
@@ -48,8 +48,8 @@ Every skill directory contains:
   self-contained scripts, but third-party dependencies are allowed when the
   Skill clearly documents how to install or invoke them.
 - **`references/`** — extra prose files linked from `SKILL.md` when a
-  workflow is too large to inline (e.g. `social-media/twitter-autopilot/references/`
-  for OAuth-gated post/engage flows).
+  workflow is too large to inline (e.g. `e-commerce/product-selection/references/`
+  for product evaluation and pricing).
 
 Use Skill-root-relative resource references such as `scripts/client.py` and
 `references/REFERENCE.md`, as recommended by the Agent Skills specification.
