@@ -58,6 +58,26 @@ def rpc_result(text: str, expected_id: int) -> dict[str, Any]:
     raise ValueError("MCP response did not include the requested result")
 
 
+def action_contracts(document: Any, keys: list[str]) -> dict[str, Any]:
+    """Track selected connector contracts, including deletions, without app copy."""
+    if not keys or any(not isinstance(k, str) or not k for k in keys) or len(set(keys)) != len(keys):
+        raise ValueError("action_keys must be unique nonempty strings")
+    rows = document.get("data") if isinstance(document, dict) else None
+    if not isinstance(rows, list):
+        raise ValueError("expected a connector action list in data")
+    selected = {}
+    for row in rows:
+        if not isinstance(row, dict) or row.get("key") not in keys:
+            continue
+        key = row["key"]
+        if key in selected or not isinstance(row.get("inputSchema"), dict):
+            raise ValueError("duplicate action or missing input schema")
+        selected[key] = {field: row.get(field) for field in (
+            "key", "operationType", "requiredScopes", "inputSchema", "outputSchema")}
+    return {"actions": {key: selected[key] for key in sorted(selected)},
+            "missing_actions": sorted(set(keys) - selected.keys())}
+
+
 def observe(source: dict[str, Any]) -> Any:
     kind = source["type"]
     url = source["url"]
@@ -88,12 +108,19 @@ def observe(source: dict[str, Any]) -> Any:
                 raise ValueError("MCP pagination repeated a cursor")
             seen.add(cursor)
         raise ValueError("MCP pagination exceeded the limit")
-    text, _ = request(url, headers={"Accept": "application/json" if kind in {"npm", "json"} else "text/markdown, text/plain"})
+    headers = {"Accept": "application/json" if kind in {"npm", "json"} else "text/markdown, text/plain"}
+    if source.get("token_env"):
+        token = os.environ.get(source["token_env"], "")
+        if not token:
+            raise ValueError("required upstream API credential is not configured")
+        headers["Authorization"] = f"Bearer {token}"
+    text, _ = request(url, headers=headers)
     if kind == "npm":
         package = json.loads(text)
         return {k: package.get(k) for k in ("version", "engines", "bin", "dist", "repository")}
     if kind == "json":
-        return json.loads(text)
+        document = json.loads(text)
+        return action_contracts(document, source["action_keys"]) if "action_keys" in source else document
     if kind == "openapi":
         try:
             specification = json.loads(text)

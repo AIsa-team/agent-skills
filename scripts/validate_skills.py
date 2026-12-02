@@ -26,6 +26,8 @@ Checks, per skill directory (``<category>/<skill>/``):
   ``_shared/aisa-rules.md`` between ``<!-- aisa-rules:start -->`` and
   ``<!-- aisa-rules:end -->`` and the text must match the source exactly
   (refresh with ``scripts/sync_shared_rules.py``).
+* ``connect-runtime-*``: every Connect Skill must bundle an exact copy of
+  ``_shared/connect-runtime.md`` in ``references/connect-runtime.md``.
 
 A skill whose ``SKILL.md`` contains ``<!-- aisa-deprecated: ... -->`` is reported
 as deprecated: its stale paths are downgraded to ``deprecated-stale-path``
@@ -721,10 +723,26 @@ def shared_rules_text(root: Path) -> str | None:
     return rules_block(source.read_text(encoding="utf-8"))
 
 
+def check_connect_runtime(root: Path, skill: Path) -> list[Issue]:
+    if skill.parent.name != "AIsa-connect":
+        return []
+    name = skill.relative_to(root).as_posix()
+    source = root / "_shared/connect-runtime.md"
+    runtime = skill / "references/connect-runtime.md"
+    if not source.is_file():
+        return [Issue(name, "connect-runtime-source-missing", "references/connect-runtime.md", 1,
+                      "_shared/connect-runtime.md is required")]
+    if not runtime.is_file() or runtime.read_bytes() != source.read_bytes():
+        return [Issue(name, "connect-runtime-stale", "references/connect-runtime.md", 1,
+                      "run scripts/sync_shared_rules.py; runtime must match _shared/connect-runtime.md")]
+    return []
+
+
 def check_skill(root: Path, skill: Path, contract: Contract, shared_rules: str | None) -> SkillReport:
     name = skill.relative_to(root).as_posix()
     skill_md = (skill / "SKILL.md").read_text(encoding="utf-8")
     report = SkillReport(name, frontmatter_version(skill_md), DEPRECATED_MARKER in skill_md)
+    report.issues.extend(check_connect_runtime(root, skill))
 
     # Shared rules block.
     block = rules_block(skill_md)

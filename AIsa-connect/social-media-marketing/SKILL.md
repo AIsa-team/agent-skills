@@ -131,6 +131,20 @@ Connect runtime when using AIsa Social; the two connection stores are different.
    inspect them before a retry to avoid duplicate posts. Partial failure on one
    account must not republish successful posts on the other accounts.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Shopify product lists use first/after/query. Canva list_designs uses
+  continuation and get_design requires designId. Listing an existing design
+  does not establish template autofill, resizing or newly generated artwork.
+- Do not treat a LinkedIn Social account as a Connect connection. The Connect
+  catalog and AIsa Social have different identifiers and authorization flows.
+  Follow social-runtime.md for the owned-account branch.
+- AIsa Social post tools have their own platform-specific options and media
+  requirements. Inspect the complete schema before quoting a publish or
+  schedule operation; a connected account alone is insufficient.
+
 ## Deliverable
 
 A source-backed topic shortlist, original content angles, platform-ready drafts and assets, exact account/time targets and per-platform draft, scheduled or published status. Include verification links or clear unresolved actions.

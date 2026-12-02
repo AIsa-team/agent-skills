@@ -16,6 +16,12 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-weekly-report"
+    "connect-reference-weekly-report",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-hubspot",
+    "aisa-connect-actions-gmail",
+    "aisa-connect-actions-googlecalendar",
+    "aisa-connect-actions-slack",
+    "aisa-connect-actions-notion"
   ]
 }

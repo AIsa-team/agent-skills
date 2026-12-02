@@ -16,6 +16,9 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-appointment-scheduling"
+    "connect-reference-appointment-scheduling",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-googlecalendar",
+    "aisa-connect-actions-gmail"
   ]
 }

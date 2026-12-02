@@ -69,10 +69,14 @@ resolve the new time with the user. Check existing post/job IDs and the content
 key before submission, then track async uploads and per-platform results to a
 final state. A successful API acceptance is not a live public post.
 
-Return successful post URLs when available. If one platform fails, show that
-failure and the successful targets; retry only the incomplete target within the
-existing task/cost authorization, after checking for an already-created post.
-Saving a draft or adding a row to a calendar is not scheduling a social post.
+Return successful post URLs and each failed destination's status. Before retrying,
+re-read the post and inspect every failed account's retryHint. The Social retry
+operation accepts only postId and retries **all eligible failed destinations**;
+it cannot target a single account. Invoke it only when the user's authorization
+and task/cost scope cover every eligible destination, after reconciling any
+already-created posts. If the user authorized only one of several eligible
+accounts, explain the complete retry scope and leave the post unchanged until
+that scope is authorized. Saving a draft or calendar row is not scheduling.
 
 ## Current documentation
 

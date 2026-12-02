@@ -128,6 +128,20 @@ A request to review supply does not authorize a purchase or supplier email.
    report only what the supported action actually completed. Never treat approval
    of a plan as permission to move money.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Shopify lists use first/after/query, not limit/cursor. Inventory quantities
+  require both inventoryItemId and locationId; discover variants, inventory items
+  and locations before reading stock. Do not join variant and inventory IDs.
+- ShipStation's app key is ship_station. Its purchase-order list uses pageSize
+  and cursor; its inventory list uses limit. The available actions do not imply
+  supplier-master data, PO creation, payments or shipment tracking.
+- Inspect current app availability and authTypes for a user-selected ERP.
+  Do not hardcode a QuickBooks Online action or a click-to-authorize flow when
+  neither is returned by discovery.
+
 ## Deliverable
 
 A dated shortage and delivery-risk table, a justified reorder queue, slow-moving stock notes, supplier message drafts and an action ledger for any records actually created or changed. Each line has a SKU/location, source and explicit missing inputs.

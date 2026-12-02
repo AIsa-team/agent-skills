@@ -132,6 +132,21 @@ application status changes. Do not promise an ATS update without that action.
    handoff succeeded, report the state and reuse existing event/message IDs
    when resuming instead of booking again.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Greenhouse list_applications filters by jobId/candidateId and uses
+  page/perPage. Workable list_candidates uses shortcode for the job filter and
+  limit/since_id/max_id; do not pass Greenhouse application fields into it.
+- Calendar free_busy_query and find_free_slots require items containing the
+  selected calendar IDs. Discover the IDs, then pass the actual time window;
+  do not assume a generic calendarId field is accepted by these actions. Do not
+  send empty items or omit the task's time window just because a schema allows it.
+- Greenhouse add_candidate_note requires candidateId, onBehalfOfUserId, body and
+  visibility. Verify the authorized ATS user and audience, never invent the user
+  ID. A note does not change an application stage or schedule an interview.
+
 ## Deliverable
 
 A limited-access recruiting coordination summary by role, missing scheduling details, proposed interview slots, candidate message drafts and verified events/updates. Keep hiring decisions with the team and record incomplete actions.

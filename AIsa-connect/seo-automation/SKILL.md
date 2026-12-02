@@ -128,6 +128,18 @@ requested mode. State unavailable metrics instead of inventing them.
    submission or URL inspection is not an indexing request; do not claim this
    workflow can force indexing, and do not substitute an undocumented endpoint.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Resolve GSC through the selected app's actions, not a similarly named GA4,
+  Ads or public-search tool. Keep siteUrl/property IDs and reporting dates in
+  the fields the discovered Search Console action specifies.
+- Generic runner fields being optional does not establish the quote service's
+  requirements. Always preserve the connection's verified end-user identity.
+- An inspection snapshot and a live URL test are different. Only use a live-test
+  or request-indexing capability when it is actually exposed and authorized.
+
 ## Deliverable
 
 A source-linked SEO review and prioritized URL/query backlog with filter/date coverage, diagnostic evidence, content briefs or exact proposed metadata, and verified saved changes. Label estimated versus first-party metrics.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inject or refresh the shared AIsa rules block in every skill's SKILL.md.
+"""Refresh shared AIsa rules and standalone Connect runtime references.
 
 The source block lives in ``_shared/aisa-rules.md`` between
 ``<!-- aisa-rules:start -->`` and ``<!-- aisa-rules:end -->``. Each skill's
@@ -17,6 +17,9 @@ Usage::
 
 ``scripts/validate_skills.py`` performs the same comparison and fails CI when a
 block drifts from the source.
+
+``_shared/connect-runtime.md`` is also copied, byte-for-byte, into each
+registered AIsa-connect Skill's ``references/connect-runtime.md``.
 """
 
 from __future__ import annotations
@@ -44,6 +47,23 @@ def source_block(path: Path = SOURCE) -> str:
 def skill_files(root: Path) -> list[Path]:
     config = json.loads((root / ".github/skill-catalog.json").read_text(encoding="utf-8"))
     return sorted(path for category in config["categories"] for path in (root / category).glob("*/SKILL.md"))
+
+
+def sync_connect_runtime(root: Path, check: bool = False) -> list[str]:
+    targets = [p.parent / "references/connect-runtime.md" for p in skill_files(root)
+               if p.parent.parent.name == "AIsa-connect"]
+    if not targets:
+        return []
+    source = (root / "_shared/connect-runtime.md").read_bytes()
+    stale = []
+    for path in targets:
+        if path.is_file() and path.read_bytes() == source:
+            continue
+        stale.append(path.relative_to(root).as_posix())
+        if not check:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(source)
+    return stale
 
 
 def frontmatter_end(text: str) -> int:
@@ -90,14 +110,15 @@ def main(argv: list[str] | None = None) -> int:
         stale.append(path.relative_to(args.root).as_posix())
         if not args.check:
             path.write_text(updated, encoding="utf-8")
+    stale.extend(sync_connect_runtime(args.root, args.check))
     if args.check:
         for name in stale:
             print(f"stale: {name}")
-        print(f"{len(stale)} SKILL.md file(s) need scripts/sync_shared_rules.py" if stale else "All shared rules blocks are current")
+        print(f"{len(stale)} shared file(s) need scripts/sync_shared_rules.py" if stale else "All shared rules and Connect runtimes are current")
         return 1 if stale else 0
     for name in stale:
         print(f"updated: {name}")
-    print(f"{len(stale)} SKILL.md file(s) updated")
+    print(f"{len(stale)} shared file(s) updated")
     return 0
 
 

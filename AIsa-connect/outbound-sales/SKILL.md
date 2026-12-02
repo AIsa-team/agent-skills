@@ -126,6 +126,19 @@ user actually wants; an existing Gmail connection is not permission to send.
    send result, look up the message before retrying; do not send the same email
    again merely because the first request timed out.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Apollo search_people and search_organizations use page/perPage and different
+  filters. search_contacts searches the selected account's contacts; it is not a
+  substitute for discovering people outside that CRM.
+- Use only the exact discovered location/title/domain filters. A schema-valid
+  filter does not guarantee that the provider returns a verified work email.
+  Inspect returned verification and coverage instead of generating addresses.
+- Gmail create_draft requires to, subject and body and is a write. Saving a draft
+  is distinct from sending it, enrolling a sequence or modifying CRM records.
+
 ## Deliverable
 
 A source-backed target list, CRM/exclusion check, personalized email and follow-up drafts, unresolved contact details and a per-contact action state. Include actual send/draft IDs only when verified.

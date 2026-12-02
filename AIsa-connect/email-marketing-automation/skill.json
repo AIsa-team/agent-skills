@@ -16,6 +16,9 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-email-marketing-automation"
+    "connect-reference-email-marketing-automation",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-shopify",
+    "aisa-connect-actions-hubspot"
   ]
 }

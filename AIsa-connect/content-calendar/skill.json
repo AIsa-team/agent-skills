@@ -16,6 +16,10 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-content-calendar"
+    "connect-reference-content-calendar",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-shopify",
+    "aisa-connect-actions-canva",
+    "aisa-connect-actions-notion"
   ]
 }

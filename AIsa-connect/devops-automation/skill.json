@@ -16,6 +16,8 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-devops-automation"
+    "connect-reference-devops-automation",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-slack"
   ]
 }

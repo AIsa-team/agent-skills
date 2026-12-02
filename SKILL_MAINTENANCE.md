@@ -93,6 +93,19 @@ DNS, response streaming, pagination, and parsing as well as socket timeouts.
   them silently.
 - REST: select relevant OpenAPI paths and follow transitive component references.
   Changes to unrelated endpoints/components do not invalidate scoped snapshots.
+- Connector actions: authenticated, read-only action-catalog JSON sources select
+  the `action_keys` declared in `maintenance/upstreams.json`. Fingerprints include
+  input/output schemas, scopes and operation types; removed actions remain visible
+  in `missing_actions`. Unrelated actions and app marketing copy are excluded.
+  Configure the repository secret `AISA_MONITOR_API_KEY` with an AIsa credential
+  permitted to read connector metadata. Missing credentials or rejected requests
+  are reported as unavailable upstreams, never successful checks. This does not
+  connect business accounts or run their actions.
+
+`_shared/connect-runtime.md` is the canonical Connect runtime. Run
+`python3 scripts/sync_shared_rules.py` after editing it; all 18 independently
+installable folders carry an identical copy. The sync check and OpenAPI validator
+reject drift. Keep app-specific contracts in each Skill's “App notes” section.
 
 Monitoring runs daily at **09:00 Asia/Shanghai**, on manual dispatch, or on a
 `repository_dispatch` event of type `skill-upstream-changed`. GitHub scheduled

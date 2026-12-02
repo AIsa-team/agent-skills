@@ -119,6 +119,19 @@ team digest format and destination instead of creating a second knowledge base.
    Otherwise keep the digest and replies as drafts. Do not mark messages read,
    close tasks, invite a bot or install recurring monitoring merely to summarize.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Slack search_messages requires query and uses count/page or cursor. get_thread
+  requires channelId and threadTs; preserve the parent thread identifier rather
+  than substituting a message body or a generic id.
+- Notion search uses pageSize/startCursor, and retrieve_page_markdown requires
+  pageId. Some Notion update actions are classified as destructive: inspect the
+  actual metadata and the requested edit before treating a digest save as safe.
+- A Google Docs or project link in a message is not itself fetched context.
+  Discover and authorize the selected supporting app before reading it.
+
 ## Deliverable
 
 A source-linked team digest plus a follow-up queue: decision/request, owner or owner-needed, due date or date-needed, context, proposed reply and state. Identify where a sent update actually went and which questions remain open.

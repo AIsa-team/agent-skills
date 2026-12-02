@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
-  "owner": "unassigned",
+  "owner": "@lijing-22",
   "languages": [],
   "runtime": {},
   "entrypoints": [],
-  "checks": { "lint": [], "typecheck": [], "build": [], "test": [] },
+  "checks": {
+    "lint": [],
+    "typecheck": [],
+    "build": [],
+    "test": []
+  },
   "upstreams": [
     "aisa-authentication",
     "aisa-mcp",

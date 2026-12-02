@@ -123,6 +123,19 @@ existing milestone baseline when supplied rather than inventing a new schedule.
    saved to Notion is not an updated task board. Do not create recurring status
    jobs or notify the whole team without that scope.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Asana list_project_tasks requires projectId, and list_task_dependencies
+  requires taskId. Discover the selected workspace/project and actual tasks;
+  the relevant lists use limit/cursor.
+- ClickUp list_list_tasks requires listId and paginates with page. Its
+  add_dependency action accepts taskId and a supported dependency direction;
+  discover and verify both task IDs and the intended direction before writing.
+- Do not substitute an unrelated app for a tracker absent from the live catalog.
+  A catalog app entry alone does not prove dependency or milestone coverage.
+
 ## Deliverable
 
 A project health summary, dependency/blocker table and sequenced action plan with task links, owners and dates. Include a before/after change queue and confirmed task updates, with unsupported or unresolved actions clearly separate.

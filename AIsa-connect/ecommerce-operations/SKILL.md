@@ -129,6 +129,20 @@ platform for an order check that does not need it.
    cannot perform the proposed write, deliver a ready-to-use queue or draft and
    mark it unexecuted; do not emulate fulfillment by altering an unrelated field.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- Shopify get_order takes id; WooCommerce get_order takes orderId. Shopify list
+  pagination is first/after, while WooCommerce uses page/perPage.
+- AfterShip get_tracking takes the tracking record id. Its list uses fields such
+  as tracking_numbers (an array), created_at_min and order_id; do not silently
+  camel-case them or replace arrays with strings. An order number, parcel
+  tracking number and AfterShip record ID differ.
+- Use AfterShip's discovered tracking actions for delivery evidence. The current
+  ship_station actions cover inventory and purchase orders; do not use them as
+  evidence of a carrier scan or a confirmed delivery.
+
 ## Deliverable
 
 One operations queue grouped by fulfillment, delivery and returns, with exact order links, owners, source-backed customer drafts and verified completed actions. Include unresolved policy questions and unqueried coverage.

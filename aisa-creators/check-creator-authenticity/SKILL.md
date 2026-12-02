@@ -86,10 +86,21 @@ permissions. Reuse the user's working AIsa connection.
 ## Run the audience Task and wait for its result
 
 Discover the exact Task capability and current schema through AIsa MCP or CLI.
-The documented operation identifier is
-`task_creators.check_audience_authenticity`; its input is
-`{"input":{"profile_url":"https://www.instagram.com/<handle>/"}}`.
-Replace the placeholder with the verified user-supplied profile.
+The current MCP operations are `task_creators.check_audience_authenticity` and
+`getJob_creators.check_audience_authenticity`. The submission arguments wrap the
+Task input in body and require a caller-supplied Idempotency-Key:
+
+```json
+{
+  "Idempotency-Key": "<stable-key-for-this-task>",
+  "body": {"input": {"profile_url": "https://www.instagram.com/<handle>/"}}
+}
+```
+
+Replace the profile with the verified user-supplied URL and use a stable key for
+this submission. Include X-AISA-Max-Price-USD only with the user's authorized
+cap under the discovered schema. Quote the same complete MCP arguments that
+will be submitted; the HTTP Task body itself is only the input envelope.
 
 Quote the exact operation and input before execution. Use an input-specific
 quote, the documented Task price cap when supported, and an idempotency key.
@@ -97,7 +108,8 @@ Keep the same key and body for reconciliation of that submission. Follow the
 shared spending rules; a setup prompt does not approve arbitrary paid samples.
 
 An accepted Job is pending, not a completed report. Retain its returned ID and
-Location, respect Retry-After, and use the discovered Job-read capability while
+Location, respect Retry-After, and call `getJob_creators.check_audience_authenticity` with
+`{"job_id":"<returned-job-id>"}` while
 the status is queued, running or settling. Never submit a second paid Task merely
 because the first has not finished. Stop on completed, failed or cancelled.
 Read completed Job.output and preserve the returned missing-field reasons.
@@ -111,20 +123,21 @@ spending gates.
 
 ## For TikTok, inspect video-view authenticity separately
 
-Resolve the profile handle and discover the latest authored video listing.
-Default to a bounded sample of the ten most recent distinct public posts, ordered
-by original publication time, excluding reposts and not treating an old pinned
-post as recent. Retain dates, video links and available view counts. If fewer
-posts or some counts are available, disclose that coverage.
-Exclude photo/carousel posts from this video check when the returned media type
-identifies them. Report the eligible video count separately from the post count.
-If pin/repost flags or publication times are absent, disclose the selection gap
-rather than claiming that the sample is definitively complete.
+Follower authenticity is unsupported for TikTok. Use the video-selection method
+from the existing [TikTok fake-view workflow](https://github.com/AIsa-team/agent-skills/blob/main/aisa-creators/check-tiktok-fake-views/SKILL.md):
 
-Select the most-viewed video **among that observed sample**, breaking ties by
-latest publication. If the user selected a specific video or a different sample,
-respect that scope instead. If no usable public video is found, request a video
-URL; do not pass the creator's handle as a video ID.
+1. Resolve the profile handle. Discover and quote `tiktok.profiles.handle.videos`
+   with the verified handle, sortBy `latest` and includePinned `true`. Build a
+   bounded sample of ten distinct authored posts by original publication time,
+   paging past older pinned posts and excluding reposts. Keep dates and links;
+   exclude photo/carousel posts when the returned media type identifies them.
+2. If a view count is missing, discover and quote
+   `get_tikhub_tiktok_analytics_fetch_video_metrics` for that item before ranking.
+   Select the eligible video with the highest observed views, breaking ties by
+   latest publication; honor a user-selected video instead. Preserve the sample
+   and eligible-video counts, unresolved views and missing pin/repost flags.
+   A private/empty account or no usable video requires a public video URL, not
+   a guessed ID or a claim about the profile's all-time most-viewed post.
 
 Discover `get_tikhub_tiktok_analytics_detect_fake_views`, quote the selected
 `item_id` as a string, then execute within the authorized scope. Set

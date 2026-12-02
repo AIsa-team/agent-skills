@@ -1,6 +1,6 @@
 # Audience and video-view report contract
 
-Reviewed 2026-12-02 against the public Task schema and TikHub operation reference.
+Reviewed 2026-12-03 against the published MCP Task/Job schemas and TikHub reference.
 Re-discover current schemas and quotes before execution.
 
 ## Audience-authenticity Task
@@ -8,7 +8,9 @@ Re-discover current schemas and quotes before execution.
 Documentation: https://aisa.one/docs/tasks/creators-check_audience_authenticity
 
 Task identity: `creators.check_audience_authenticity`.
-The request envelope has an input object containing only profile_url; do not add
+MCP uses `body.input.profile_url` and a required `Idempotency-Key`; Job reads
+use `getJob_creators.check_audience_authenticity` with the returned `job_id`.
+The HTTP Task body has an input object containing only profile_url; do not add
 a platform, video ID, sampling limit or provider option that is not in its schema.
 Instagram account URLs and YouTube @handle or channel/UC… URLs are supported.
 The documented request does not accept TikTok, an Instagram post/Reel, a YouTube

@@ -121,6 +121,19 @@ a provisional threshold and let the user tune it.
    executing, verify the result and retain its link. Do not silently update
    amounts, consent or stage while producing a read-only pipeline review.
 
+## App notes
+
+Re-discover the current action schemas before use.
+
+- HubSpot search_deals supports properties, filterGroups, limit and after;
+  get_deal requires recordId, not dealId. list_properties needs objectType.
+  Resolve the selected pipeline's real fields before applying stage filters.
+- Gmail search_threads requires query and uses maxResults. Calendar list_events
+  uses calendarId, timeMin/timeMax, maxResults and pageToken; do not pass the
+  CRM's pagination or date fields into those tools.
+- Available CRM properties and history may vary. Do not equate an absent field
+  or unqueried email thread with no sales activity.
+
 ## Deliverable
 
 A dated pipeline snapshot, by-stage totals and a prioritized opportunity table with risk evidence, owner, next step and deal link. Include activity/field coverage, optional agreed follow-up drafts and a verified action ledger.

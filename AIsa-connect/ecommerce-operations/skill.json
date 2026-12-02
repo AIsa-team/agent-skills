@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "owner": "unassigned",
+  "owner": "@lijing-22",
   "languages": [],
   "runtime": {},
   "entrypoints": [],
@@ -16,6 +16,10 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "aisa-connect-catalog"
+    "aisa-connect-catalog",
+    "aisa-connect-actions-shopify",
+    "aisa-connect-actions-woocommerce",
+    "aisa-connect-actions-aftership",
+    "aisa-connect-actions-ship_station"
   ]
 }

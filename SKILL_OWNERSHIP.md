@@ -69,3 +69,23 @@ The monitor flags unassigned ownership even when the skill is verified current.
 | `social-media/youtube-serp` | @chaimengphp | [Historical skill or predecessor](https://github.com/AIsa-team/agent-skills/commit/49ebd76ab3e37f54cd562da7309e428efbacc729) |
 
 [bulk-import]: https://github.com/AIsa-team/agent-skills/commit/5dcdad1c6f4e0afe5b9e2c0d1b99cbfd35681a88
+
+## Connect expansion maintenance
+
+The nine Connect workflows introduced in [PR #138](https://github.com/AIsa-team/agent-skills/pull/138)
+are maintained by `@lijing-22`, who authored this expansion and requested the review fixes.
+This is a maintenance assignment for these new workflows, not attribution for
+previously imported Skills.
+
+- `AIsa-connect/supply-chain-management`
+- `AIsa-connect/ecommerce-operations`
+- `AIsa-connect/team-communication`
+- `AIsa-connect/project-management`
+- `AIsa-connect/pipeline-management`
+- `AIsa-connect/outbound-sales`
+- `AIsa-connect/seo-automation`
+- `AIsa-connect/social-media-marketing`
+- `AIsa-connect/recruiting`
+
+`aisa-creators/check-creator-authenticity`, introduced in the same PR, is also
+maintained by `@lijing-22`.
