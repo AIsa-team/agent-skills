@@ -27,9 +27,9 @@ The generic AIsa Skill is the platform entry at [`platform/aisa/`](./platform/ai
 | [E-commerce](./e-commerce/) | 4 | Product selection, market assessment, pricing, tracking, compliance research, and product content production. |
 | [Creative](./creative/) | 0 | Image and video generation workflows. |
 | [AIsa Connect](./AIsa-connect/) | 18 | Cross-app business, sales, marketing, scheduling, network and DevOps workflows. |
-| [AIsa Creators](./aisa-creators/) | 7 | Creator discovery, campaign fit, audience analysis and TikTok commerce evidence. |
+| [AIsa Creators](./aisa-creators/) | 8 | Creator discovery, campaign fit, audience analysis and TikTok commerce evidence. |
 
-This catalog contains **74 skills**.
+This catalog contains **75 skills**.
 
 <!-- catalog:end -->
 
@@ -154,6 +154,7 @@ This catalog contains **74 skills**.
 | Skill | Version | Description |
 |---|---|---|
 | [analyze-creator-audience](./aisa-creators/analyze-creator-audience/) | 0.1.0 | Use AIsa audience reports to assess whether a known creator reaches a campaign market and audience, with source-specific coverage. |
+| [check-creator-authenticity](./aisa-creators/check-creator-authenticity/) | 0.1.0 | Audit a creator profile for audience-authenticity signals with AIsa. Use for fake-follower checks on sampled Instagram engagers or YouTube commenters, and a separate TikTok video-view risk check; return a source-linked report with the actual population, denominator and limitations. |
 | [check-creator-shop-sales](./aisa-creators/check-creator-shop-sales/) | 0.1.0 | Use AIsa creator commerce and TikTok Shop data to review a creator’s sales history, product mix and suitability for an affiliate campaign. |
 | [check-tiktok-fake-views](./aisa-creators/check-tiktok-fake-views/) | 0.1.0 | Assess view inflation for a TikTok video or the most-viewed of a creator’s ten latest posts, with a sourced risk score and collaboration recommendation. |
 | [find-competitor-creators](./aisa-creators/find-competitor-creators/) | 0.1.0 | Use AIsa social and commerce data to study competitor creator campaigns, identify disclosed partners and prioritize outreach. |

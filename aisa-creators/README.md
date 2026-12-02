@@ -6,11 +6,12 @@ Choose the workflow that matches the campaign question. Each skill installs inde
 
 <!-- category:start -->
 
-This category contains 7 self-contained Agent Skills.
+This category contains 8 self-contained Agent Skills.
 
 | Skill | Version | Description |
 |---|---|---|
 | [analyze-creator-audience](./analyze-creator-audience/) | 0.1.0 | Use AIsa audience reports to assess whether a known creator reaches a campaign market and audience, with source-specific coverage. |
+| [check-creator-authenticity](./check-creator-authenticity/) | 0.1.0 | Audit a creator profile for audience-authenticity signals with AIsa. Use for fake-follower checks on sampled Instagram engagers or YouTube commenters, and a separate TikTok video-view risk check; return a source-linked report with the actual population, denominator and limitations. |
 | [check-creator-shop-sales](./check-creator-shop-sales/) | 0.1.0 | Use AIsa creator commerce and TikTok Shop data to review a creator’s sales history, product mix and suitability for an affiliate campaign. |
 | [check-tiktok-fake-views](./check-tiktok-fake-views/) | 0.1.0 | Assess view inflation for a TikTok video or the most-viewed of a creator’s ten latest posts, with a sourced risk score and collaboration recommendation. |
 | [find-competitor-creators](./find-competitor-creators/) | 0.1.0 | Use AIsa social and commerce data to study competitor creator campaigns, identify disclosed partners and prioritize outreach. |

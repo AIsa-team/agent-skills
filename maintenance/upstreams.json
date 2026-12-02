@@ -319,5 +319,9 @@
   "aisa-unified-accounts": {
     "type": "docs",
     "url": "https://aisa.one/docs/resources/unified-apis.md"
+  },
+  "creator-authenticity-reference": {
+    "type": "docs",
+    "url": "https://aisa.one/docs/tasks/creators-check_audience_authenticity.md"
   }
 }
