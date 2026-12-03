@@ -311,5 +311,179 @@
     "paths": [
       "^/apis/v1/social/"
     ]
+  },
+  "aisa-connect-catalog": {
+    "type": "json",
+    "url": "https://connector.oomol.com/public/v1/apps?locale=en"
+  },
+  "aisa-unified-accounts": {
+    "type": "docs",
+    "url": "https://aisa.one/docs/resources/unified-apis.md"
+  },
+  "creator-authenticity-reference": {
+    "type": "docs",
+    "url": "https://aisa.one/docs/tasks/creators-check_audience_authenticity.md"
+  },
+  "aisa-connect-actions-shopify": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/shopify/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "shopify.list_products",
+      "shopify.get_product",
+      "shopify.list_inventory_items",
+      "shopify.get_inventory_quantities",
+      "shopify.list_locations",
+      "shopify.list_orders",
+      "shopify.get_order"
+    ]
+  },
+  "aisa-connect-actions-ship_station": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/ship_station/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "ship_station.list_purchase_orders",
+      "ship_station.get_purchase_order",
+      "ship_station.list_inventory_levels"
+    ]
+  },
+  "aisa-connect-actions-woocommerce": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/woocommerce/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "woocommerce.list_orders",
+      "woocommerce.get_order"
+    ]
+  },
+  "aisa-connect-actions-aftership": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/aftership/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "aftership.list_trackings",
+      "aftership.get_tracking"
+    ]
+  },
+  "aisa-connect-actions-apollo": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/apollo/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "apollo.search_people",
+      "apollo.search_organizations",
+      "apollo.search_contacts"
+    ]
+  },
+  "aisa-connect-actions-gmail": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/gmail/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "gmail.search_threads",
+      "gmail.create_draft",
+      "gmail.send_draft"
+    ]
+  },
+  "aisa-connect-actions-hubspot": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/hubspot/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "hubspot.search_deals",
+      "hubspot.get_deal",
+      "hubspot.list_properties"
+    ]
+  },
+  "aisa-connect-actions-googlecalendar": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/googlecalendar/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "googlecalendar.list_calendars",
+      "googlecalendar.list_events",
+      "googlecalendar.free_busy_query",
+      "googlecalendar.find_free_slots"
+    ]
+  },
+  "aisa-connect-actions-asana": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/asana/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "asana.list_projects",
+      "asana.list_project_tasks",
+      "asana.list_task_dependencies"
+    ]
+  },
+  "aisa-connect-actions-clickup": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/clickup/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "clickup.list_list_tasks",
+      "clickup.get_task",
+      "clickup.add_dependency"
+    ]
+  },
+  "aisa-connect-actions-greenhouse": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/greenhouse/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "greenhouse.list_jobs",
+      "greenhouse.list_applications",
+      "greenhouse.get_candidate",
+      "greenhouse.add_candidate_note"
+    ]
+  },
+  "aisa-connect-actions-workable": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/workable/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "workable.list_jobs",
+      "workable.list_candidates",
+      "workable.get_candidate"
+    ]
+  },
+  "aisa-connect-actions-slack": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/slack/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "slack.search_messages",
+      "slack.get_thread"
+    ]
+  },
+  "aisa-connect-actions-notion": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/notion/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "notion.search",
+      "notion.retrieve_page_markdown",
+      "notion.update_page_markdown"
+    ]
+  },
+  "aisa-connect-actions-canva": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/canva/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "canva.list_designs",
+      "canva.get_design"
+    ]
+  },
+  "aisa-connect-actions-google_search_console": {
+    "type": "json",
+    "url": "https://api.aisa.one/apis/v1/connector/apps/google_search_console/actions",
+    "token_env": "AISA_MONITOR_API_KEY",
+    "action_keys": [
+      "google_search_console.list_sites",
+      "google_search_console.query_search_analytics",
+      "google_search_console.inspect_url"
+    ]
   }
 }

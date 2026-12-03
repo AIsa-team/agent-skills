@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "owner": "@lijing-22",
+  "languages": [],
+  "runtime": {},
+  "entrypoints": [],
+  "checks": {
+    "lint": [],
+    "typecheck": [],
+    "build": [],
+    "test": []
+  },
+  "upstreams": [
+    "aisa-authentication",
+    "aisa-mcp",
+    "aisa-cli",
+    "aisa-mcp-catalog",
+    "creator-task-registry",
+    "creator-authenticity-reference",
+    "creator-fake-view-reference"
+  ]
+}

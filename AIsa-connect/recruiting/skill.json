@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "owner": "@lijing-22",
+  "languages": [],
+  "runtime": {},
+  "entrypoints": [],
+  "checks": {
+    "lint": [],
+    "typecheck": [],
+    "build": [],
+    "test": []
+  },
+  "upstreams": [
+    "aisa-authentication",
+    "aisa-cli",
+    "aisa-mcp",
+    "aisa-mcp-catalog",
+    "aisa-agent-quickstart",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-greenhouse",
+    "aisa-connect-actions-workable",
+    "aisa-connect-actions-googlecalendar"
+  ]
+}

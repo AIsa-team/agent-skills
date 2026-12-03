@@ -16,6 +16,8 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-crm-automation"
+    "connect-reference-crm-automation",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-hubspot"
   ]
 }

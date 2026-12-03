@@ -16,6 +16,10 @@
     "aisa-mcp",
     "aisa-mcp-catalog",
     "aisa-agent-quickstart",
-    "connect-reference-meeting-notes"
+    "connect-reference-meeting-notes",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-hubspot",
+    "aisa-connect-actions-gmail",
+    "aisa-connect-actions-notion"
   ]
 }

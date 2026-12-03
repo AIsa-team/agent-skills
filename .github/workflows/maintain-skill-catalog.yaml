@@ -55,6 +55,7 @@ jobs:
       - name: Observe upstreams and generate warnings
         env:
           AISA_MONITOR_MCP_TOKEN: ${{ secrets.AISA_MONITOR_MCP_TOKEN }}
+          AISA_MONITOR_API_KEY: ${{ secrets.AISA_MONITOR_API_KEY }}
         run: .venv/bin/python .github/scripts/skill_maintenance.py scan --previous /tmp/skill-previous-state.json --output build/maintenance
       - name: Save observations independently of main
         env:

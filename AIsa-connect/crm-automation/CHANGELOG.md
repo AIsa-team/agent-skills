@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Synchronize the shared Connect runtime, verify caller identity and support OAuth/sessionless credential setup.
+
 ## 0.1.1
 
 - Confirm the user-selected apps before connecting accounts, show real authorization links, and verify connection status and permissions before task execution.

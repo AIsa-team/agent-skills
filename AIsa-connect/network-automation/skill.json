@@ -15,6 +15,9 @@
     "aisa-cli",
     "aisa-mcp",
     "aisa-mcp-catalog",
-    "aisa-agent-quickstart"
+    "aisa-agent-quickstart",
+    "aisa-connect-catalog",
+    "aisa-connect-actions-slack",
+    "aisa-connect-actions-notion"
   ]
 }

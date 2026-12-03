@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import copy
 import os
 import subprocess
 import sys
@@ -14,6 +15,59 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import skill_lifecycle as lifecycle
 import skill_maintenance as maintenance
 from test_skill_lifecycle import repository
+
+
+class ConnectorActionMonitoringTests(unittest.TestCase):
+    def action(self):
+        return {"key": "example.read", "operationType": "read", "requiredScopes": ["read"],
+                "inputSchema": {"type": "object", "required": ["recordId"],
+                                "properties": {"recordId": {"type": "string"}}},
+                "outputSchema": {"type": "object"}}
+
+    def test_contract_changes_change_digest_without_changing_app_index(self):
+        original = {"data": [self.action()]}
+        before = maintenance.fingerprint(maintenance.action_contracts(original, ["example.read"]))
+        for field, replacement in (("inputSchema", {"required": ["newId"]}),
+                                   ("outputSchema", {"type": "array"}),
+                                   ("requiredScopes", ["admin"]),
+                                   ("operationType", "destructive")):
+            with self.subTest(field=field):
+                changed = copy.deepcopy(original)
+                changed["data"][0][field] = replacement
+                self.assertNotEqual(before, maintenance.fingerprint(
+                    maintenance.action_contracts(changed, ["example.read"])))
+
+    def test_unrelated_actions_and_copy_do_not_trigger_review_but_deletions_do(self):
+        original = {"data": [self.action()]}
+        before = maintenance.action_contracts(original, ["example.read"])
+        modified = copy.deepcopy(original)
+        modified["data"][0]["description"] = "New marketing copy"
+        modified["data"].append({"key": "other.action", "inputSchema": {}})
+        self.assertEqual(before, maintenance.action_contracts(modified, ["example.read"]))
+        removed = maintenance.action_contracts({"data": []}, ["example.read"])
+        self.assertEqual(removed["missing_actions"], ["example.read"])
+        self.assertNotEqual(maintenance.fingerprint(before), maintenance.fingerprint(removed))
+
+    def test_malformed_schema_is_unavailable_rather_than_a_successful_snapshot(self):
+        for value in ({"data": {}}, {"data": [{"key": "example.read"}]},
+                      {"data": [self.action(), self.action()]}):
+            with self.assertRaises(ValueError):
+                maintenance.action_contracts(value, ["example.read"])
+
+    def test_authenticated_metadata_requires_configured_credential(self):
+        source = {"type": "json", "url": "https://example.com/actions",
+                  "token_env": "TEST_METADATA_TOKEN", "action_keys": ["example.read"]}
+        with patch.dict(os.environ, {"TEST_METADATA_TOKEN": ""}), \
+             patch.object(maintenance, "request") as request:
+            with self.assertRaisesRegex(ValueError, "credential is not configured"):
+                maintenance.observe(source)
+            request.assert_not_called()
+        with patch.dict(os.environ, {"TEST_METADATA_TOKEN": "sample-auth"}), \
+             patch.object(maintenance, "request", return_value=(json.dumps({"data": [self.action()]}), {})) as request:
+            result = maintenance.observe(source)
+            self.assertEqual(result["missing_actions"], [])
+            self.assertEqual(request.call_args.kwargs["headers"]["Authorization"], "Bearer sample-auth")
+            self.assertNotIn("sample-auth", json.dumps(result))
 
 
 class FreshnessTests(unittest.TestCase):
