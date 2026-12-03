@@ -1,74 +1,74 @@
 # Skill maintenance report
 
-Generated 2026-12-02T01:19:03.247203+00:00. Warnings are advisory.
+Generated 2026-12-03T01:21:23.073126+00:00. Warnings are advisory.
 
 | Skill | Owner | Version | Update age | Review age | Status |
 |---|---|---|---|---|---|
-| AIsa-connect/appointment-scheduling | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/content-calendar | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/crm-automation | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/devops-automation | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/email-marketing-automation | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/marketing-analytics | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/meeting-notes | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/network-automation | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/weekly-report | unassigned | 0.1.1 | 4d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/aisa-provider | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/cn-llm | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/llm-router | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/analyze-creator-audience | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/check-creator-shop-sales | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/check-tiktok-fake-views | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-competitor-creators | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-creators-by-brief | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-creators-by-keyword | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-similar-creators | unassigned | 0.1.0 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/compliance-checker | unassigned | 1.0.0 | 28d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/e-commerce-content-studio | @chaimengphp | 1.1.0 | 28d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/product-selection | unassigned | 1.0.2 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/product-tracking | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/crypto-market-data | @karensheng | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/market | @chaimengphp | 1.0.2 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/marketpulse | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-arbitrage | @karensheng | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-arbitrage-zh | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-data | @karensheng | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-data-zh | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-analysis | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-dividend | unassigned | 1.0.3 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-hot | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-portfolio | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-rumors | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-watchlist | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/trend-forecast | @drowecode | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/us-stock-analyst | unassigned | 1.0.2 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/article-seo-geo-review | @zhenlonghe | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/creator-marketing | @fatflowers | 0.0.2 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/kol-creator-discovery | @lijing-22 | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/seo-keyword-research | @lijing-22 | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/use-similarweb | @lhymmEU | 1.1.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| platform/aisa | @eddiearc | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/aisa-tavily | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/last30days | @karensheng | 1.1.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/last30days-zh | unassigned | 1.0.10 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/multi-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/multi-source-search | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/perplexity-research | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/perplexity-search | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/scholar-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/smart-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/tavily-extract | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/tavily-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/web-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/aisa-twitter-api | unassigned | 1.1.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/aisa-twitter-command-center | unassigned | 1.0.4 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/aisa-twitter-post-engage | unassigned | 1.0.4 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/aisa-youtube-search | unassigned | 1.0.2 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/twitter-autopilot | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/twitter-command-center-search-post | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/x-intelligence-automation | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/youtube-search | unassigned | 1.0.1 | 43d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/youtube-serp | @chaimengphp | 1.0.1 | 43d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/appointment-scheduling | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/content-calendar | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/crm-automation | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/devops-automation | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/email-marketing-automation | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/marketing-analytics | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/meeting-notes | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/network-automation | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/weekly-report | unassigned | 0.1.1 | 5d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/aisa-provider | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/cn-llm | @chaimengphp | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/llm-router | @chaimengphp | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/analyze-creator-audience | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/check-creator-shop-sales | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/check-tiktok-fake-views | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-competitor-creators | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-creators-by-brief | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-creators-by-keyword | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-similar-creators | unassigned | 0.1.0 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/compliance-checker | unassigned | 1.0.0 | 29d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/e-commerce-content-studio | @chaimengphp | 1.1.0 | 29d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/product-selection | unassigned | 1.0.2 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/product-tracking | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/crypto-market-data | @karensheng | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/market | @chaimengphp | 1.0.2 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/marketpulse | @chaimengphp | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-arbitrage | @karensheng | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-arbitrage-zh | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-data | @karensheng | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-data-zh | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-analysis | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-dividend | unassigned | 1.0.3 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-hot | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-portfolio | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-rumors | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-watchlist | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/trend-forecast | @drowecode | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/us-stock-analyst | unassigned | 1.0.2 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/article-seo-geo-review | @zhenlonghe | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/creator-marketing | @fatflowers | 0.0.2 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/kol-creator-discovery | @lijing-22 | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/seo-keyword-research | @lijing-22 | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/use-similarweb | @lhymmEU | 1.1.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| platform/aisa | @eddiearc | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/aisa-tavily | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/last30days | @karensheng | 1.1.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/last30days-zh | unassigned | 1.0.10 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/multi-search | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/multi-source-search | @chaimengphp | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/perplexity-research | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/perplexity-search | @chaimengphp | 1.0.1 | 44d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/scholar-search | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/smart-search | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/tavily-extract | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/tavily-search | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/web-search | unassigned | 1.0.1 | 44d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| social-media/benchmark-social-accounts | unassigned | 1.0.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/find-social-conversations | unassigned | 1.0.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/improve-youtube-retention | unassigned | 1.1.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/manage-location-reviews | unassigned | 1.1.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/prepare-social-posts | unassigned | 1.0.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/publish-social-posts | unassigned | 1.0.1 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/report-social-performance | unassigned | 1.1.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/triage-social-replies | unassigned | 1.1.1 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/youtube-search | unassigned | 2.0.0 | 0d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
 
 ## Pending evidence
 
@@ -108,25 +108,25 @@ Generated 2026-12-02T01:19:03.247203+00:00. Warnings are advisory.
 - ai-models/llm-router — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
 - ai-models/llm-router — unavailable upstreams: [aisa-api-ai-models](https://aisa.one/openapi.yaml)
 - ai-models/llm-router — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-ai-models](https://aisa.one/openapi.yaml)
-- aisa-creators/analyze-creator-audience — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/analyze-creator-audience — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/analyze-creator-audience — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/analyze-creator-audience — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
-- aisa-creators/check-creator-shop-sales — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/check-creator-shop-sales — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/check-creator-shop-sales — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/check-creator-shop-sales — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
-- aisa-creators/check-tiktok-fake-views — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/check-tiktok-fake-views — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-fake-view-reference](https://aisa.one/docs/api-reference/tikhub/get_tikhub-tiktok-analytics-detect_fake_views.md)
 - aisa-creators/check-tiktok-fake-views — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/check-tiktok-fake-views — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-fake-view-reference](https://aisa.one/docs/api-reference/tikhub/get_tikhub-tiktok-analytics-detect_fake_views.md)
-- aisa-creators/find-competitor-creators — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/find-competitor-creators — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/find-competitor-creators — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/find-competitor-creators — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
-- aisa-creators/find-creators-by-brief — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/find-creators-by-brief — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/find-creators-by-brief — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/find-creators-by-brief — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
-- aisa-creators/find-creators-by-keyword — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/find-creators-by-keyword — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/find-creators-by-keyword — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/find-creators-by-keyword — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
-- aisa-creators/find-similar-creators — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- aisa-creators/find-similar-creators — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - aisa-creators/find-similar-creators — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml)
 - aisa-creators/find-similar-creators — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-api-marketing](https://aisa.one/openapi.yaml), [creator-task-registry](https://api.aisa.one/v1/tasks?domain=creators)
 - e-commerce/compliance-checker — changed upstreams: [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
@@ -240,30 +240,30 @@ Generated 2026-12-02T01:19:03.247203+00:00. Warnings are advisory.
 - search-research/web-search — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
 - search-research/web-search — unavailable upstreams: [aisa-api-search-research](https://aisa.one/openapi.yaml)
 - search-research/web-search — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-search-research](https://aisa.one/openapi.yaml)
-- social-media/aisa-twitter-api — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [doc-128752d84419](https://aisa.one/docs/guides/pricing.md)
-- social-media/aisa-twitter-api — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-twitter-api — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml), [doc-128752d84419](https://aisa.one/docs/guides/pricing.md)
-- social-media/aisa-twitter-command-center — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/aisa-twitter-command-center — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-twitter-command-center — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-twitter-post-engage — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/aisa-twitter-post-engage — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-twitter-post-engage — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-youtube-search — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/aisa-youtube-search — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/aisa-youtube-search — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/twitter-autopilot — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [doc-e4638a7a5d8b](https://aisa.one/docs/api-reference.md)
-- social-media/twitter-autopilot — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/twitter-autopilot — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml), [doc-e4638a7a5d8b](https://aisa.one/docs/api-reference.md)
-- social-media/twitter-command-center-search-post — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/twitter-command-center-search-post — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/twitter-command-center-search-post — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/x-intelligence-automation — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/x-intelligence-automation — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/x-intelligence-automation — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/youtube-search — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md)
-- social-media/youtube-search — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/youtube-search — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/youtube-serp — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [doc-e4638a7a5d8b](https://aisa.one/docs/api-reference.md)
-- social-media/youtube-serp — unavailable upstreams: [aisa-api-social-media](https://aisa.one/openapi.yaml)
-- social-media/youtube-serp — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-api-social-media](https://aisa.one/openapi.yaml), [doc-e4638a7a5d8b](https://aisa.one/docs/api-reference.md)
+- social-media/benchmark-social-accounts — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- social-media/benchmark-social-accounts — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-api-social-media](https://aisa.one/openapi.yaml), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- social-media/benchmark-social-accounts — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json), [aisa-api-social-media](https://aisa.one/openapi.yaml), [aisa-mcp-catalog](https://mcp.aisa.one/servers)
+- social-media/find-social-conversations — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/find-social-conversations — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-api-social-media](https://aisa.one/openapi.yaml)
+- social-media/find-social-conversations — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-api-social-media](https://aisa.one/openapi.yaml)
+- social-media/improve-youtube-retention — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/improve-youtube-retention — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/improve-youtube-retention — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/manage-location-reviews — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/manage-location-reviews — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/manage-location-reviews — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/prepare-social-posts — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/prepare-social-posts — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/prepare-social-posts — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/publish-social-posts — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/publish-social-posts — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/publish-social-posts — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/report-social-performance — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/report-social-performance — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/report-social-performance — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/triage-social-replies — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/triage-social-replies — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp)
+- social-media/triage-social-replies — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
+- social-media/youtube-search — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest)
+- social-media/youtube-search — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-api-social-media](https://aisa.one/openapi.yaml)
+- social-media/youtube-search — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-api-social-media](https://aisa.one/openapi.yaml)
