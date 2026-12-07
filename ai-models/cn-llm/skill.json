@@ -14,7 +14,17 @@
     "lint": [],
     "typecheck": [],
     "build": [],
-    "test": []
+    "test": [
+      [
+        "{python}",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    ]
   },
   "upstreams": [
     "aisa-authentication",
