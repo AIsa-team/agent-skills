@@ -3,7 +3,7 @@ name: find-creators-by-keyword
 description: "Use AIsa social post search to identify creators who repeatedly publish about buyer keywords, hashtags or local phrases."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Find creators by keyword

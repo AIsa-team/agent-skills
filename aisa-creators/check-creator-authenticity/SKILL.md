@@ -3,7 +3,7 @@ name: check-creator-authenticity
 description: "Audit a creator profile for audience-authenticity signals with AIsa. Use for fake-follower checks on sampled Instagram engagers or YouTube commenters, and a separate TikTok video-view risk check; return a source-linked report with the actual population, denominator and limitations."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Check creator authenticity

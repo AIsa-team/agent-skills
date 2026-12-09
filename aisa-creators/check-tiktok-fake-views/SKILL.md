@@ -3,7 +3,7 @@ name: check-tiktok-fake-views
 description: "Assess view inflation for a TikTok video or the most-viewed of a creator’s ten latest posts, with a sourced risk score and collaboration recommendation."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Check a TikTok video for inflated views

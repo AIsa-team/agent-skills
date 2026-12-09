@@ -3,7 +3,7 @@ name: check-creator-shop-sales
 description: "Use AIsa creator commerce and TikTok Shop data to review a creator’s sales history, product mix and suitability for an affiliate campaign."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Check creator shop sales
