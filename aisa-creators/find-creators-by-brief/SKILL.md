@@ -3,7 +3,7 @@ name: find-creators-by-brief
 description: "Use AIsa to turn a product, market and campaign goal into a creator shortlist with public contacts, content fit and an invitation draft."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Find creators from a campaign brief

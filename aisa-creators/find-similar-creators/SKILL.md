@@ -3,7 +3,7 @@ name: find-similar-creators
 description: "Use AIsa to expand a known creator profile into comparable accounts, exclude the seed and prepare a contactable campaign shortlist."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Find similar creators from a seed profile

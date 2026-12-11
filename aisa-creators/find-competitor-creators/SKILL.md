@@ -3,7 +3,7 @@ name: find-competitor-creators
 description: "Use AIsa social and commerce data to study competitor creator campaigns, identify disclosed partners and prioritize outreach."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Find creators who promoted a competitor

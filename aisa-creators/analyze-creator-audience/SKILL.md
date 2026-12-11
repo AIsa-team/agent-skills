@@ -3,7 +3,7 @@ name: analyze-creator-audience
 description: "Use AIsa audience reports to assess whether a known creator reaches a campaign market and audience, with source-specific coverage."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Analyze a creator audience
