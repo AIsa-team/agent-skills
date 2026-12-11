@@ -1,84 +1,84 @@
 # Skill maintenance report
 
-Generated 2026-12-10T01:13:48.711426+00:00. Warnings are advisory.
+Generated 2026-12-11T01:13:02.453284+00:00. Warnings are advisory.
 
 | Skill | Owner | Version | Update age | Review age | Status |
 |---|---|---|---|---|---|
-| AIsa-connect/appointment-scheduling | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/content-calendar | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/crm-automation | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/devops-automation | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/ecommerce-operations | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/email-marketing-automation | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/marketing-analytics | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/meeting-notes | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/network-automation | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/outbound-sales | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/pipeline-management | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/project-management | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/recruiting | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/seo-automation | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/social-media-marketing | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/supply-chain-management | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/team-communication | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| AIsa-connect/weekly-report | unassigned | 0.1.2 | 6d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/aisa-provider | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/cn-llm | @chaimengphp | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| ai-models/llm-router | @chaimengphp | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/analyze-creator-audience | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/check-creator-authenticity | @lijing-22 | 0.1.0 | 6d | never verified | review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/check-creator-shop-sales | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/check-tiktok-fake-views | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-competitor-creators | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-creators-by-brief | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-creators-by-keyword | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| aisa-creators/find-similar-creators | unassigned | 0.1.0 | 13d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/compliance-checker | unassigned | 1.0.0 | 36d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/e-commerce-content-studio | @chaimengphp | 1.1.0 | 36d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/product-selection | unassigned | 1.0.2 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| e-commerce/product-tracking | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/crypto-market-data | @karensheng | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/market | @chaimengphp | 1.0.2 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/marketpulse | @chaimengphp | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-arbitrage | @karensheng | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-arbitrage-zh | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-data | @karensheng | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/prediction-market-data-zh | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-analysis | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-dividend | unassigned | 1.0.3 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-hot | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-portfolio | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-rumors | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/stock-watchlist | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/trend-forecast | @drowecode | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| financial/us-stock-analyst | unassigned | 1.0.2 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/article-seo-geo-review | @zhenlonghe | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/creator-marketing | @fatflowers | 0.0.2 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/kol-creator-discovery | @lijing-22 | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/seo-keyword-research | @lijing-22 | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| marketing/use-similarweb | @lhymmEU | 1.1.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| platform/aisa | @eddiearc | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/aisa-tavily | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/last30days | @karensheng | 1.1.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/last30days-zh | unassigned | 1.0.10 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/multi-search | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/multi-source-search | @chaimengphp | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/perplexity-research | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/perplexity-search | @chaimengphp | 1.0.1 | 51d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/scholar-search | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/smart-search | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/tavily-extract | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/tavily-search | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| search-research/web-search | unassigned | 1.0.1 | 51d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
-| social-media/benchmark-social-accounts | unassigned | 1.0.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/find-social-conversations | unassigned | 1.0.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/improve-youtube-retention | unassigned | 1.1.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/manage-location-reviews | unassigned | 1.1.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/prepare-social-posts | unassigned | 1.0.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/publish-social-posts | unassigned | 1.0.1 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/report-social-performance | unassigned | 1.1.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/triage-social-replies | unassigned | 1.1.1 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
-| social-media/youtube-search | unassigned | 2.0.0 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/appointment-scheduling | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/content-calendar | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/crm-automation | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/devops-automation | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/ecommerce-operations | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/email-marketing-automation | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/marketing-analytics | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/meeting-notes | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/network-automation | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/outbound-sales | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/pipeline-management | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/project-management | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/recruiting | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/seo-automation | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/social-media-marketing | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/supply-chain-management | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/team-communication | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| AIsa-connect/weekly-report | unassigned | 0.1.2 | 7d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/aisa-provider | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/cn-llm | @chaimengphp | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| ai-models/llm-router | @chaimengphp | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/analyze-creator-audience | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/check-creator-authenticity | @lijing-22 | 0.1.0 | 7d | never verified | review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/check-creator-shop-sales | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/check-tiktok-fake-views | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-competitor-creators | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-creators-by-brief | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-creators-by-keyword | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| aisa-creators/find-similar-creators | unassigned | 0.1.0 | 14d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/compliance-checker | unassigned | 1.0.0 | 37d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/e-commerce-content-studio | @chaimengphp | 1.1.0 | 37d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/product-selection | unassigned | 1.0.2 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| e-commerce/product-tracking | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/crypto-market-data | @karensheng | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/market | @chaimengphp | 1.0.2 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/marketpulse | @chaimengphp | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-arbitrage | @karensheng | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-arbitrage-zh | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-data | @karensheng | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/prediction-market-data-zh | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-analysis | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-dividend | unassigned | 1.0.3 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-hot | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-portfolio | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-rumors | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/stock-watchlist | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/trend-forecast | @drowecode | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| financial/us-stock-analyst | unassigned | 1.0.2 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/article-seo-geo-review | @zhenlonghe | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/creator-marketing | @fatflowers | 0.0.2 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/kol-creator-discovery | @lijing-22 | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/seo-keyword-research | @lijing-22 | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| marketing/use-similarweb | @lhymmEU | 1.1.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| platform/aisa | @eddiearc | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/aisa-tavily | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/last30days | @karensheng | 1.1.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/last30days-zh | unassigned | 1.0.10 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/multi-search | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/multi-source-search | @chaimengphp | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/perplexity-research | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/perplexity-search | @chaimengphp | 1.0.1 | 52d | never verified | no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/scholar-search | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/smart-search | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/tavily-extract | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/tavily-search | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| search-research/web-search | unassigned | 1.0.1 | 52d | never verified | owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable |
+| social-media/benchmark-social-accounts | unassigned | 1.0.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/find-social-conversations | unassigned | 1.0.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/improve-youtube-retention | unassigned | 1.1.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/manage-location-reviews | unassigned | 1.1.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/prepare-social-posts | unassigned | 1.0.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/publish-social-posts | unassigned | 1.0.1 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/report-social-performance | unassigned | 1.1.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/triage-social-replies | unassigned | 1.1.1 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
+| social-media/youtube-search | unassigned | 2.0.0 | 8d | never verified | owner unassigned; review overdue; upstream change pending; monitoring unavailable |
 
 ## Pending evidence
 
@@ -124,7 +124,7 @@ Generated 2026-12-10T01:13:48.711426+00:00. Warnings are advisory.
 - AIsa-connect/seo-automation — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en)
 - AIsa-connect/seo-automation — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-connect-actions-google_search_console](https://api.aisa.one/apis/v1/connector/apps/google_search_console/actions)
 - AIsa-connect/seo-automation — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en), [aisa-connect-actions-google_search_console](https://api.aisa.one/apis/v1/connector/apps/google_search_console/actions)
-- AIsa-connect/social-media-marketing — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en)
+- AIsa-connect/social-media-marketing — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en), [aisa-unified-accounts](https://aisa.one/docs/resources/unified-apis.md)
 - AIsa-connect/social-media-marketing — unavailable upstreams: [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-connect-actions-shopify](https://api.aisa.one/apis/v1/connector/apps/shopify/actions), [aisa-connect-actions-canva](https://api.aisa.one/apis/v1/connector/apps/canva/actions)
 - AIsa-connect/social-media-marketing — unreviewed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp](https://mcp.aisa.one/mcp), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en), [aisa-unified-accounts](https://aisa.one/docs/resources/unified-apis.md), [aisa-connect-actions-shopify](https://api.aisa.one/apis/v1/connector/apps/shopify/actions), [aisa-connect-actions-canva](https://api.aisa.one/apis/v1/connector/apps/canva/actions), [aisa-social-provider](https://aisa.one/docs/openapi-public/aisa-social.json)
 - AIsa-connect/supply-chain-management — changed upstreams: [aisa-authentication](https://aisa.one/docs/guides/authentication.md), [aisa-cli](https://registry.npmjs.org/@aisa-one%2Fcli/latest), [aisa-mcp-catalog](https://mcp.aisa.one/servers), [aisa-agent-quickstart](https://aisa.one/docs/agent-quickstart.md), [aisa-connect-catalog](https://connector.oomol.com/public/v1/apps?locale=en)
