@@ -25,6 +25,19 @@ if sys.platform == "win32":
     sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding="utf-8", errors="replace")
 
 
+class StreamRequestError(RuntimeError):
+    """Raised when a streaming request fails before yielding chunks."""
+
+    def __init__(self, payload: Dict[str, Any]):
+        self.payload = payload
+        err = payload.get("error") if isinstance(payload, dict) else None
+        if isinstance(err, dict):
+            msg = err.get("message") or json.dumps(payload, ensure_ascii=False)
+        else:
+            msg = json.dumps(payload, ensure_ascii=False)
+        super().__init__(str(msg))
+
+
 class CNLLMClient:
     """China LLM Unified Gateway Client."""
 
@@ -95,35 +108,47 @@ class CNLLMClient:
 
             if stream:
                 return self._handle_stream(response)
-            else:
+            with response:
                 return json.loads(response.read().decode("utf-8"))
 
         except urllib.error.HTTPError as e:
-            error_body = e.read().decode("utf-8")
             try:
-                return json.loads(error_body)
+                error_body = e.read().decode("utf-8", errors="replace")
+            finally:
+                e.close()
+            try:
+                error_payload = json.loads(error_body)
             except json.JSONDecodeError:
-                return {"error": {"code": str(e.code), "message": error_body}}
+                error_payload = {"error": {"code": str(e.code), "message": error_body}}
+            if stream:
+                raise StreamRequestError(error_payload) from e
+            return error_payload
         except urllib.error.URLError as e:
-            return {"error": {"code": "NETWORK_ERROR", "message": str(e.reason)}}
+            error_payload = {"error": {"code": "NETWORK_ERROR", "message": str(e.reason)}}
+            if stream:
+                raise StreamRequestError(error_payload) from e
+            return error_payload
 
     def _handle_stream(self, response) -> Generator[str, None, None]:
         """Handle streaming response (SSE)."""
-        for line in response:
-            line = line.decode("utf-8").strip()
-            if line.startswith("data: "):
-                data = line[6:]
-                if data == "[DONE]":
-                    break
-                try:
-                    chunk = json.loads(data)
-                    if "choices" in chunk and chunk["choices"]:
-                        delta = chunk["choices"][0].get("delta", {})
-                        content = delta.get("content", "")
-                        if content:
-                            yield content
-                except json.JSONDecodeError:
-                    continue
+        try:
+            for line in response:
+                line = line.decode("utf-8").strip()
+                if line.startswith("data: "):
+                    data = line[6:]
+                    if data == "[DONE]":
+                        break
+                    try:
+                        chunk = json.loads(data)
+                        if "choices" in chunk and chunk["choices"]:
+                            delta = chunk["choices"][0].get("delta", {})
+                            content = delta.get("content", "")
+                            if content:
+                                yield content
+                    except json.JSONDecodeError:
+                        continue
+        finally:
+            response.close()
 
     def chat(
         self,
@@ -216,7 +241,10 @@ class CNLLMClient:
                         "latency": elapsed
                     }
                 else:
-                    content = response.get("choices", [{}])[0].get("message", {}).get("content", "")
+                    choices = response.get("choices") or []
+                    first_choice = choices[0] if isinstance(choices, list) and choices and isinstance(choices[0], dict) else {}
+                    message_obj = first_choice.get("message") or {}
+                    content = message_obj.get("content", "") if isinstance(message_obj, dict) else ""
                     usage = response.get("usage", {})
                     results[model] = {
                         "success": True,
@@ -323,6 +351,9 @@ Examples:
                     print(chunk, end="", flush=True)
                 print()  # Final newline
                 sys.exit(0)
+            except StreamRequestError as e:
+                print(json.dumps(e.payload, ensure_ascii=False))
+                sys.exit(1)
             except Exception as e:
                 print(json.dumps({"error": {"code": "STREAM_ERROR", "message": str(e)}}, ensure_ascii=False))
                 sys.exit(1)
