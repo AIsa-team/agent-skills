@@ -8,7 +8,7 @@ AIsa 是阿里云通义千问重点客户合作伙伴（Qwen Key Account），�
 
 AIsa 同时提供 **Kimi K2.5**（月之暗面旗舰推理模型），定价约为官方价格的 **八折**。
 
-> ⚠️ 以下所有定价仅供参考，实时价格以 AIsa 官方为准：https://marketplace.aisa.one/pricing
+> ⚠️ 以下所有定价仅供参考，实时价格以 AIsa 官方为准：https://aisa.one/pricing
 
 ## 快速配置
 
@@ -64,7 +64,7 @@ Kimi K2.5 是月之暗面最新的推理模型，通过 AIsa 访问可享受约 
 | 输入/1M | ~$0.60 | ~$0.75 | ~20% |
 | 输出/1M | ~$2.40 | ~$3.00 | ~20% |
 
-> 实际价格可能变动，以 https://marketplace.aisa.one/pricing 为准。
+> 实际价格可能变动，以 https://aisa.one/pricing 为准。
 
 **⚠️ 重要限制：** Kimi K2.5 **只接受 `temperature=1.0`**，使用其他值会返回错误：
 ```
@@ -144,7 +144,7 @@ openclaw models set aisa/qwen3-max
 
 ## 获取 API 密钥
 
-1. 访问 https://marketplace.aisa.one/
+1. 访问 https://console.aisa.one/api-keys
 2. 注册并创建 API 密钥
 3. 设置为 `AISA_API_KEY` 或使用引导向导
 

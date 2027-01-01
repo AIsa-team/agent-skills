@@ -3,7 +3,7 @@ name: llm-router
 description: 'Unified LLM Gateway - One API for 70+ AI models. Route to GPT, Claude, Gemini, Qwen, Deepseek, Grok and more with a single API key. Use when: the user needs model routing, provider setup, or Chinese LLM access guidance.'
 compatibility: Designed for Agent Skills compatible clients such as OpenClaw, Claude Code, Hermes, and GitHub-backed skill catalogs. Requires system binaries curl, python3, environment variables AISA_API_KEY and internet access to api.aisa.one.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   aisa:
     emoji: 🧠
     requires:
@@ -122,7 +122,7 @@ Replace 100+ API keys with one. Access GPT-4, Claude-3, Gemini, Qwen, Deepseek, 
 | Deepseek | Deepseek | deepseek-chat, deepseek-coder, deepseek-v3, deepseek-r1 |
 | Grok | xAI | grok-2, grok-beta |
 
-> **Note**: Model availability may vary. Check [marketplace.aisa.one/pricing](https://marketplace.aisa.one/pricing) for the full list of currently available models and pricing.
+> **Note**: Model availability may vary. Check [aisa.one/pricing](https://aisa.one/pricing) for the full list of currently available models and pricing.
 
 ## Quick Start
 
@@ -503,7 +503,7 @@ print(response.choices[0].message.content)
 
 ## Pricing
 
-Token-based pricing varies by model. Check [marketplace.aisa.one/pricing](https://marketplace.aisa.one/pricing) for current rates.
+Token-based pricing varies by model. Check [aisa.one/pricing](https://aisa.one/pricing) for current rates.
 
 | Model Family | Approximate Cost |
 |--------------|------------------|
@@ -524,4 +524,4 @@ The settled cost of each call is returned in the `X-AISA-Customer-Cost-Micros-US
 
 ## Full API Reference
 
-See [API Reference](https://aisa.mintlify.app/api-reference/introduction) for complete endpoint documentation.
+See [API Reference](https://aisa.one/docs/api-reference) for complete endpoint documentation.

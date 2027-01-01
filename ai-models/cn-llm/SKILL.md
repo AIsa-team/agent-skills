@@ -3,7 +3,7 @@ name: cn-llm
 description: 'China LLM Gateway - Unified interface for Chinese LLMs including Qwen, DeepSeek, GLM, Baichuan. OpenAI compatible, one API Key for all models. Use when: the user needs model routing, provider setup, or Chinese LLM access guidance.'
 compatibility: Designed for Agent Skills compatible clients such as OpenClaw, Claude Code, Hermes, and GitHub-backed skill catalogs. Requires system binaries curl, python3, environment variables AISA_API_KEY and internet access to api.aisa.one.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   aisa:
     emoji: 🐉
     requires:
@@ -128,7 +128,7 @@ Qwen, DeepSeek, GLM, Baichuan, Moonshot, and more - unified API access.
 | deepseek-v3-0324 | $1.20/M | $4.80/M | V3 stable version |
 | deepseek-v3.1 | $4.00/M | $12.00/M | Latest Terminus version |
 
-> **Note**: Prices are in M (million tokens). Model availability may change, see [marketplace.aisa.one/pricing](https://marketplace.aisa.one/pricing) for the latest list.
+> **Note**: Prices are in M (million tokens). Model availability may change, see [aisa.one/pricing](https://aisa.one/pricing) for the latest list.
 
 ## Quick Start
 
@@ -442,4 +442,4 @@ Common error codes:
 
 ## Full API Reference
 
-See [API Reference](https://docs.aisa.one/reference/) for complete endpoint documentation.
+See [API Reference](https://aisa.one/docs/api-reference) for complete endpoint documentation.

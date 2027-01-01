@@ -29,7 +29,7 @@ Set your API key before running commands:
 export AISA_API_KEY="your-key-here"
 ```
 
-Get `AISA_API_KEY` from https://marketplace.aisa.one
+Get `AISA_API_KEY` from https://console.aisa.one/api-keys
 
 ## Usage
 

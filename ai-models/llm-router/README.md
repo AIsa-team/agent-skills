@@ -55,6 +55,6 @@ print(response.choices[0].message.content)
 | Deepseek | deepseek-chat, deepseek-coder, deepseek-v3, deepseek-r1 |
 | xAI | grok-2, grok-beta |
 
-> Check [marketplace.aisa.one/pricing](https://marketplace.aisa.one/pricing) for full model list.
+> Check [aisa.one/pricing](https://aisa.one/pricing) for full model list.
 
 See [SKILL.md](SKILL.md) for full documentation.

@@ -25,7 +25,7 @@ class LLMRouterClient:
     
     BASE_URL = "https://api.aisa.one/v1"
     
-    # Popular models for reference (check marketplace.aisa.one/pricing for full list)
+    # Popular models for reference (check aisa.one/pricing for full list)
     SUPPORTED_MODELS = {
         "openai": ["gpt-4.1", "gpt-4o", "gpt-4o-mini", "gpt-4-turbo", "o1", "o1-mini", "o3-mini"],
         "anthropic": ["claude-3-5-sonnet", "claude-3-opus", "claude-3-sonnet", "claude-3-haiku"],

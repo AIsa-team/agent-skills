@@ -30,7 +30,7 @@ class CNLLMClient:
 
     BASE_URL = "https://api.aisa.one/v1"
 
-    # Supported Chinese LLMs (from marketplace.aisa.one/pricing)
+    # Supported Chinese LLMs (from aisa.one/pricing)
     SUPPORTED_MODELS = {
         "Qwen3 (Alibaba)": [
             "qwen3-max",

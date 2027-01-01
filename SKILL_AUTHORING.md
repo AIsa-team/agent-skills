@@ -252,7 +252,7 @@ Always link to the canonical docs host: **`https://aisa.one/docs/...`**
 
 Do **not** use:
 
-- `https://docs.aisa.one/...` (legacy subdomain; redirects today, may not later)
+- `https://docs.aisa.one/...` (retired subdomain; its links no longer open)
 - `https://aisa.mintlify.app/...` (preview/staging host; not a stable URL)
 
 Common targets:
