@@ -3,7 +3,7 @@ name: aisa-provider
 description: Configure AIsa as a first-class model provider for OpenClaw, enabling production access to major Chinese AI models (Qwen, DeepSeek, Kimi K2.5, Doubao) through official partnerships with Alibaba Cloud, BytePlus, and Moonshot. Use this skill when the user wants to set up Chinese AI models, configure AIsa API access, compare pricing between AIsa and other providers (OpenRouter, Bailian), switch between Qwen/DeepSeek/Kimi models, or troubleshoot AIsa provider configuration in OpenClaw. Also use when the user mentions AISA_API_KEY, asks about Chinese LLM pricing, Kimi K2.5 setup, or needs help with Qwen Key Account setup.
 compatibility: Designed for Agent Skills compatible clients such as OpenClaw, Claude Code, Hermes, and GitHub-backed skill catalogs. Requires system binaries curl, openclaw, environment variables AISA_API_KEY and internet access to api.aisa.one.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   aisa:
     emoji: 🇨🇳
     requires:
@@ -71,7 +71,7 @@ AIsa is a unified API gateway providing production access to China's leading AI 
 
 AIsa also provides access to **Kimi K2.5** (Moonshot AI's flagship reasoning model) at approximately **80% of official pricing**.
 
-> ⚠️ All pricing listed below is for reference. Real-time pricing is subject to change — always check https://marketplace.aisa.one/pricing for the latest rates.
+> ⚠️ All pricing listed below is for reference. Real-time pricing is subject to change — always check https://aisa.one/pricing for the latest rates.
 
 ## Quick Setup
 
@@ -249,7 +249,7 @@ OpenClaw will use the model's default temperature when not explicitly set.
 | Input/1M | ~$0.60 | ~$0.75 | ~20% off |
 | Output/1M | ~$2.40 | ~$3.00 | ~20% off |
 
-> Actual pricing may vary. Check https://marketplace.aisa.one/pricing for real-time rates.
+> Actual pricing may vary. Check https://aisa.one/pricing for real-time rates.
 
 ### Additional Models Available via AIsa
 
@@ -310,7 +310,7 @@ openclaw models set aisa/qwen3-max
 
 ## Pricing Comparison (per 1M tokens)
 
-> All pricing below is for reference. Real-time pricing is subject to change — always check https://marketplace.aisa.one/pricing for the latest rates.
+> All pricing below is for reference. Real-time pricing is subject to change — always check https://aisa.one/pricing for the latest rates.
 
 ### Qwen MT Flash (lightweight)
 - **AIsa**: $0.05 input / $0.30 output (**~50% off** retail)
@@ -400,7 +400,7 @@ AIsa has **no daily request limits** (unlike the free Qwen Portal which caps at 
 
 ## Get an API Key
 
-1. Visit https://marketplace.aisa.one/
+1. Visit https://console.aisa.one/api-keys
 2. Sign up and create an API key
 3. Set it as `AISA_API_KEY` or use the onboarding wizard
 

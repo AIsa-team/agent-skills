@@ -4,7 +4,7 @@ description: '通过 AIsa API 查询跨平台预测市场数据。支持 Polymar
 license: MIT
 compatibility: Designed for Agent Skills compatible clients such as OpenClaw, Claude Code, Hermes, and GitHub-backed skill catalogs. Requires system binaries python3, environment variables AISA_API_KEY and internet access to api.aisa.one.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   aisa:
     emoji: 📈
     requires:
@@ -183,4 +183,4 @@ Validated against the published OpenAPI contract (https://aisa.one/openapi.json)
 
 所有操作均为**只读**，通过 HTTPS GET 请求 `api.aisa.one`。不执行交易、不连接钱包、除 API Key 外不发送个人数据。每次调用的实际费用通过响应头 `X-AISA-Customer-Cost-Micros-USD`（整数微美元，1 美元 = 1,000,000 微美元）返回，响应体中没有费用字段。
 
-完整文档：[AIsa API 参考](https://docs.aisa.one/reference/)。
+完整文档：[AIsa API 参考](https://aisa.one/docs/zh/api-reference)。

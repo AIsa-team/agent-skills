@@ -3,7 +3,7 @@ name: aisa-tavily
 description: 'Search the web and extract public page content through AIsa''s Tavily-backed API relay. Use when: the user needs web search, source discovery, current news lookup, or URL content extraction. Supports concise result sets, deeper research, and news-focused queries.'
 compatibility: Designed for Agent Skills compatible clients such as OpenClaw, Claude Code, Hermes, and GitHub-backed skill catalogs. Requires system binaries node, environment variables AISA_API_KEY and internet access to api.aisa.one.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   aisa:
     emoji: 🔎
     requires:
@@ -131,7 +131,7 @@ Requirements:
 - Internet access with outbound requests to `https://aisa.one` and `https://api.aisa.one`
 
 Auth, relay, and side-effect notes:
-- This skill requires `AISA_API_KEY` from https://marketplace.aisa.one
+- This skill requires `AISA_API_KEY` from https://console.aisa.one/api-keys
 - Requests are sent through AIsa's remote relay at `https://aisa.one` and `https://api.aisa.one`
 - This skill does not use OAuth
 - This skill does not upload media or files
@@ -146,7 +146,7 @@ Auth, relay, and side-effect notes:
 
 ## Notes
 
-- Needs `AISA_API_KEY` from https://marketplace.aisa.one
+- Needs `AISA_API_KEY` from https://console.aisa.one/api-keys
 - Powered by AIsa's unified API gateway (`https://aisa.one` / `https://api.aisa.one`)
 - Use `--deep` for complex research questions
 - Use `--topic news` for current events

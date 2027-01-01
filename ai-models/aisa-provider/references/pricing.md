@@ -1,6 +1,6 @@
 # AIsa Pricing Reference
 
-> ⚠️ All prices below are for reference only (as of February 2026). Real-time pricing is subject to change — always check https://marketplace.aisa.one/pricing for the latest rates.
+> ⚠️ All prices below are for reference only (as of February 2026). Real-time pricing is subject to change — always check https://aisa.one/pricing for the latest rates.
 
 All prices are per 1 million tokens (USD).
 
