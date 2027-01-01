@@ -4,7 +4,7 @@
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -50,14 +50,14 @@
       "aisa-connect-actions-googlecalendar": "https://api.aisa.one/apis/v1/connector/apps/googlecalendar/actions",
       "aisa-connect-actions-gmail": "https://api.aisa.one/apis/v1/connector/apps/gmail/actions"
     },
-    "notification_digest": "dbe4f4e6422412e17dfd75f8d5198200d9ab1e385583af41c2bedbedac5cd4d0"
+    "notification_digest": "20c499c35f112ba2f3118c4b146a87df49ca722b09318664af1791a3e54f84df"
   },
   {
     "skill": "AIsa-connect/content-calendar",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -106,14 +106,14 @@
       "aisa-connect-actions-canva": "https://api.aisa.one/apis/v1/connector/apps/canva/actions",
       "aisa-connect-actions-notion": "https://api.aisa.one/apis/v1/connector/apps/notion/actions"
     },
-    "notification_digest": "cd664b8c86137c6239d85f0d7afe318b78a2ff51b78d31849c16769e344141f3"
+    "notification_digest": "3dba69eca0107fbae397586e750aa6f1023775e4026eaddd54750a1d55f88ee1"
   },
   {
     "skill": "AIsa-connect/crm-automation",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -156,14 +156,14 @@
       "aisa-connect-catalog": "https://connector.oomol.com/public/v1/apps?locale=en",
       "aisa-connect-actions-hubspot": "https://api.aisa.one/apis/v1/connector/apps/hubspot/actions"
     },
-    "notification_digest": "6d15977295216bd62218a816c3ffbfa1c9da9b33142ff05a23d35a7c5c23e744"
+    "notification_digest": "d89b6059ffacaa9814d9bf180c9f792dc52a4e680feacc830dc233e1382e348b"
   },
   {
     "skill": "AIsa-connect/devops-automation",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -206,14 +206,14 @@
       "aisa-connect-catalog": "https://connector.oomol.com/public/v1/apps?locale=en",
       "aisa-connect-actions-slack": "https://api.aisa.one/apis/v1/connector/apps/slack/actions"
     },
-    "notification_digest": "5dedb142ed23d43422fc704ffab05a136f79a3a3598dd1cd1f7f16d1ef95c931"
+    "notification_digest": "ce2dd646bfd2911e3a0031600be10886bcdb758e334aaec705b7210f3d2f8185"
   },
   {
     "skill": "AIsa-connect/ecommerce-operations",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -262,14 +262,14 @@
       "aisa-connect-actions-aftership": "https://api.aisa.one/apis/v1/connector/apps/aftership/actions",
       "aisa-connect-actions-ship_station": "https://api.aisa.one/apis/v1/connector/apps/ship_station/actions"
     },
-    "notification_digest": "da50f61496c6b6510c4bc079ec59a4f8a3179a084a2b8da78892d8c27f01c7b4"
+    "notification_digest": "abf7f938bbb5a953230023c7dc5ae3549e7c00e0046555f813d93a069dd78bc5"
   },
   {
     "skill": "AIsa-connect/email-marketing-automation",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -315,14 +315,14 @@
       "aisa-connect-actions-shopify": "https://api.aisa.one/apis/v1/connector/apps/shopify/actions",
       "aisa-connect-actions-hubspot": "https://api.aisa.one/apis/v1/connector/apps/hubspot/actions"
     },
-    "notification_digest": "fdcf8e7ebbb08815ab50ec50c10b87c5b7354f1df51c17818297681d6e1d300e"
+    "notification_digest": "5ed9c8bcfb7fdc6f60a6c87b6963582a82c5bdaf94923f38ca72fe3c750d5338"
   },
   {
     "skill": "AIsa-connect/marketing-analytics",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -368,14 +368,14 @@
       "aisa-connect-actions-hubspot": "https://api.aisa.one/apis/v1/connector/apps/hubspot/actions",
       "aisa-connect-actions-shopify": "https://api.aisa.one/apis/v1/connector/apps/shopify/actions"
     },
-    "notification_digest": "113f99bd96197d5e15bec042ee4c1b770cee586ba0813d8684318e89a2ec55c3"
+    "notification_digest": "438a34442739fa4cccc008619a4f8165302e19a5ead00dcab7eda95dcb6deb2d"
   },
   {
     "skill": "AIsa-connect/meeting-notes",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -424,14 +424,14 @@
       "aisa-connect-actions-gmail": "https://api.aisa.one/apis/v1/connector/apps/gmail/actions",
       "aisa-connect-actions-notion": "https://api.aisa.one/apis/v1/connector/apps/notion/actions"
     },
-    "notification_digest": "893b3c786c3777f00e19d3c0bc709fc8dad9b1dcbfeadb26cc852db29787deca"
+    "notification_digest": "01d0997979f72ea430213164972d4ad4ed6cba214275097f31e43e753b17618c"
   },
   {
     "skill": "AIsa-connect/network-automation",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -475,14 +475,14 @@
       "aisa-connect-actions-slack": "https://api.aisa.one/apis/v1/connector/apps/slack/actions",
       "aisa-connect-actions-notion": "https://api.aisa.one/apis/v1/connector/apps/notion/actions"
     },
-    "notification_digest": "5e4c5dc8f7afea4a41e778911a902f6556e97a07d0435f7fc9956bd352d9bd1f"
+    "notification_digest": "6bf66fb3897ad0362aaa0dbb978d9e7536fcd6d54134e7866bbfd497637931a6"
   },
   {
     "skill": "AIsa-connect/outbound-sales",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -528,14 +528,14 @@
       "aisa-connect-actions-gmail": "https://api.aisa.one/apis/v1/connector/apps/gmail/actions",
       "aisa-connect-actions-hubspot": "https://api.aisa.one/apis/v1/connector/apps/hubspot/actions"
     },
-    "notification_digest": "63fabbca40fab8d39118d8661026355fede6201ed5d1f3a24f049d47aa29a494"
+    "notification_digest": "3fc2c43411d287b5ed35e1bd5314d59cd0a983d545686e3411d140589c67ac54"
   },
   {
     "skill": "AIsa-connect/pipeline-management",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -581,14 +581,14 @@
       "aisa-connect-actions-gmail": "https://api.aisa.one/apis/v1/connector/apps/gmail/actions",
       "aisa-connect-actions-googlecalendar": "https://api.aisa.one/apis/v1/connector/apps/googlecalendar/actions"
     },
-    "notification_digest": "4c3aa159d2f742c045867f8cbff84f48122c7c8bc74e2b1ecfca870b8e9a6990"
+    "notification_digest": "c22803ced6168fc3545011e61068d0d4a6c8b3675b8f931ccd8d3220bd77872f"
   },
   {
     "skill": "AIsa-connect/project-management",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -631,14 +631,14 @@
       "aisa-connect-actions-asana": "https://api.aisa.one/apis/v1/connector/apps/asana/actions",
       "aisa-connect-actions-clickup": "https://api.aisa.one/apis/v1/connector/apps/clickup/actions"
     },
-    "notification_digest": "f2997fefcf48ee0d6c3f2a6c058cfcf9459cc4f2e265134755d32aa33c1d51bc"
+    "notification_digest": "bf040dd115c3272ae112cebc37c208a683340979e3c8beb747f5843cb46bc009"
   },
   {
     "skill": "AIsa-connect/recruiting",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -684,14 +684,14 @@
       "aisa-connect-actions-workable": "https://api.aisa.one/apis/v1/connector/apps/workable/actions",
       "aisa-connect-actions-googlecalendar": "https://api.aisa.one/apis/v1/connector/apps/googlecalendar/actions"
     },
-    "notification_digest": "3ac4012682c6ece069d6c658aaefaa6381de50ca25f2ca2c123a8265e8d1ddd5"
+    "notification_digest": "2986b136b2f162f1f6652eb457044ace3952378df6d692a52d121820a5fdc218"
   },
   {
     "skill": "AIsa-connect/seo-automation",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -731,14 +731,14 @@
       "aisa-connect-catalog": "https://connector.oomol.com/public/v1/apps?locale=en",
       "aisa-connect-actions-google_search_console": "https://api.aisa.one/apis/v1/connector/apps/google_search_console/actions"
     },
-    "notification_digest": "9c7c480865db916cccb716d18c3184f2e12659e8dd8372dd698c606f6186a78c"
+    "notification_digest": "cbe8ce21e156b77bd8b509a14998671d1b0422ee7862c9717540134d41bdb820"
   },
   {
     "skill": "AIsa-connect/social-media-marketing",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -787,14 +787,14 @@
       "aisa-connect-actions-canva": "https://api.aisa.one/apis/v1/connector/apps/canva/actions",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "21603b852fe73211a41c40589a1a83fcab31994887526cf193a8d4c029a3c588"
+    "notification_digest": "29e3399eebc0aa168700c4c6704cc5fdf0407ea49e37a8783930484953a7a7ed"
   },
   {
     "skill": "AIsa-connect/supply-chain-management",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -837,14 +837,14 @@
       "aisa-connect-actions-shopify": "https://api.aisa.one/apis/v1/connector/apps/shopify/actions",
       "aisa-connect-actions-ship_station": "https://api.aisa.one/apis/v1/connector/apps/ship_station/actions"
     },
-    "notification_digest": "cb73640e7c29295e7338bde3c0412dfe487a87f8e06fb67c5e747d7a742c98b9"
+    "notification_digest": "bb2c850d0bc0019eea715f0b3a534039db21e62dbe2cc62075a917563aefddac"
   },
   {
     "skill": "AIsa-connect/team-communication",
     "owner": "@lijing-22",
     "version": "0.1.0",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -887,14 +887,14 @@
       "aisa-connect-actions-slack": "https://api.aisa.one/apis/v1/connector/apps/slack/actions",
       "aisa-connect-actions-notion": "https://api.aisa.one/apis/v1/connector/apps/notion/actions"
     },
-    "notification_digest": "437faeb08565723f62f135567cb42bf73d2bb7ecbcacace04dfe0fab6543e2ae"
+    "notification_digest": "9b63c10c3762ff288046463398c17624f9f8bb441145aaa7083fd699e1fa3cc1"
   },
   {
     "skill": "AIsa-connect/weekly-report",
     "owner": "unassigned",
     "version": "0.1.2",
     "updated_at": "2026-12-03T14:09:26+08:00",
-    "update_age_days": 27,
+    "update_age_days": 28,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -949,14 +949,14 @@
       "aisa-connect-actions-slack": "https://api.aisa.one/apis/v1/connector/apps/slack/actions",
       "aisa-connect-actions-notion": "https://api.aisa.one/apis/v1/connector/apps/notion/actions"
     },
-    "notification_digest": "2053e0fda6d3eadf89d4c1b916cfbd64f53425a1b2db353183185b5f0b517f23"
+    "notification_digest": "ce122531d3eec0b89d38a9cab177ffa23d3734059b119b575ef906d60a2db578"
   },
   {
     "skill": "ai-models/aisa-provider",
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -988,7 +988,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1019,7 +1019,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1050,7 +1050,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1095,7 +1095,7 @@
     "owner": "@lijing-22",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1135,14 +1135,14 @@
       "creator-authenticity-reference": "https://aisa.one/docs/tasks/creators-check_audience_authenticity.md",
       "creator-fake-view-reference": "https://aisa.one/docs/api-reference/tikhub/get_tikhub-tiktok-analytics-detect_fake_views.md"
     },
-    "notification_digest": "e673f8666e56f5c34c716c8a7bceb742c598f9f214f28761b6d93ac46ea917d8"
+    "notification_digest": "aeadd7614467e36b74263139c0f0061928de08d7ccf2f3398aa79f2635705e20"
   },
   {
     "skill": "aisa-creators/check-creator-shop-sales",
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1187,7 +1187,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1232,7 +1232,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1277,7 +1277,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1322,7 +1322,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1367,7 +1367,7 @@
     "owner": "unassigned",
     "version": "0.1.1",
     "updated_at": "2026-12-11T15:25:42+08:00",
-    "update_age_days": 19,
+    "update_age_days": 20,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1412,7 +1412,7 @@
     "owner": "unassigned",
     "version": "1.0.0",
     "updated_at": "2026-11-03T20:21:02+08:00",
-    "update_age_days": 57,
+    "update_age_days": 58,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1457,7 +1457,7 @@
     "owner": "@chaimengphp",
     "version": "1.1.0",
     "updated_at": "2026-11-03T16:13:45+08:00",
-    "update_age_days": 57,
+    "update_age_days": 58,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1513,7 +1513,7 @@
     "owner": "unassigned",
     "version": "1.0.2",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1549,7 +1549,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1585,7 +1585,7 @@
     "owner": "@karensheng",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1621,8 +1621,7 @@
       "doc-964e2886206e"
     ],
     "unavailable_upstreams": [
-      "aisa-api-financial",
-      "doc-964e2886206e"
+      "aisa-api-financial"
     ],
     "unreviewed_upstreams": [
       "aisa-authentication",
@@ -1683,7 +1682,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.2",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1714,7 +1713,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1748,7 +1747,7 @@
     "owner": "@karensheng",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1782,7 +1781,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1814,7 +1813,7 @@
     "owner": "@karensheng",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1848,7 +1847,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1880,7 +1879,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1912,7 +1911,7 @@
     "owner": "unassigned",
     "version": "1.0.3",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1944,7 +1943,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -1976,7 +1975,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2008,7 +2007,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2040,7 +2039,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2072,7 +2071,7 @@
     "owner": "@drowecode",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2102,14 +2101,14 @@
       "doc-e4638a7a5d8b": "https://aisa.one/docs/api-reference.md",
       "doc-128752d84419": "https://aisa.one/docs/guides/pricing.md"
     },
-    "notification_digest": "5e3181b499d515f3e3bbbb3c13e9ecac70048fb63b71bd2664f525e38523d592"
+    "notification_digest": "688d576c4a6e5da42a2be50f52195dd621a27e262e7046186ba0e0819d6e4c72"
   },
   {
     "skill": "financial/us-stock-analyst",
     "owner": "unassigned",
     "version": "1.0.2",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2141,7 +2140,7 @@
     "owner": "@zhenlonghe",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2181,7 +2180,7 @@
     "owner": "@fatflowers",
     "version": "0.0.2",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2219,7 +2218,7 @@
     "owner": "@lijing-22",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2259,7 +2258,7 @@
     "owner": "@lijing-22",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2290,7 +2289,7 @@
     "owner": "@lhymmEU",
     "version": "1.1.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2330,14 +2329,14 @@
       "aisa-api-similarweb": "https://aisa.one/docs/openapi/similarweb.json",
       "doc-128752d84419": "https://aisa.one/docs/guides/pricing.md"
     },
-    "notification_digest": "53a39cb030e2695fb948bc8dc6c0ed083edd849536dc0af881f7cd2f7bd0842d"
+    "notification_digest": "2ccdcccf49f8058f0fb13b8d8ceeaf7ba0d6d136c6d2a94676bbfa2e6cc60656"
   },
   {
     "skill": "platform/aisa",
     "owner": "@eddiearc",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2381,7 +2380,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2413,7 +2412,7 @@
     "owner": "@karensheng",
     "version": "1.1.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2461,14 +2460,14 @@
       "aisa-polymarket-public-search": "https://aisa.one/docs/api-reference/polymarket-gamma/any_polymarket_data_apis_v1_polymarket_public_search.md",
       "doc-128752d84419": "https://aisa.one/docs/guides/pricing.md"
     },
-    "notification_digest": "305fbec996b0273f78dca6f6fb7270aa6b39cd9afc42b75736b64cd56acf7fe8"
+    "notification_digest": "42bdde14566b588e37b2167afb0e0c687d9d3f08739df1c7d8fd5343e9c1c921"
   },
   {
     "skill": "search-research/last30days-zh",
     "owner": "unassigned",
     "version": "1.0.10",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2500,7 +2499,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2532,7 +2531,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2578,7 +2577,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2610,7 +2609,7 @@
     "owner": "@chaimengphp",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2653,7 +2652,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2685,7 +2684,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2717,7 +2716,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2749,7 +2748,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2781,7 +2780,7 @@
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-10-20T05:39:03+08:00",
-    "update_age_days": 72,
+    "update_age_days": 73,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2813,7 +2812,7 @@
     "owner": "unassigned",
     "version": "1.0.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2851,14 +2850,14 @@
       "aisa-api-social-media": "https://aisa.one/openapi.yaml",
       "aisa-mcp-catalog": "https://mcp.aisa.one/servers"
     },
-    "notification_digest": "a8cd42986bc85b99034688b1e14db8ff30bbc0abbf4aa073fba64eb3dcaf36a5"
+    "notification_digest": "c983b3c37680e15c4ee774042aaeabd9d4c5bb91e6df141b31cf9e8731b0589d"
   },
   {
     "skill": "social-media/find-social-conversations",
     "owner": "unassigned",
     "version": "1.0.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2896,7 +2895,7 @@
     "owner": "unassigned",
     "version": "1.1.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2927,14 +2926,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "538f0caaec9bcc7dc3794ea301243338720ed6a541f4d9f1585968fe2a5db9c1"
+    "notification_digest": "584f33d201f2c99b62995ca3a8cab191d5ecfb530e135527c4ba371ce781a8d6"
   },
   {
     "skill": "social-media/manage-location-reviews",
     "owner": "unassigned",
     "version": "1.1.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -2965,14 +2964,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "06ce91752b919a6f51a09840d4bc8b55c1616842fc44cb376ad080bc58df907d"
+    "notification_digest": "b669c4d076b8f6a851f111def796945569930dc28cb1ad66b0ebac5ee7a45fef"
   },
   {
     "skill": "social-media/prepare-social-posts",
     "owner": "unassigned",
     "version": "1.0.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -3003,14 +3002,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "08269c198faa193c33f27fb989382a48d454353b31d9c0e33c06aa94e1e08a73"
+    "notification_digest": "f69915736f9dfcb4db955978006f953bde21ff1ab6b1d0187a9046ae9c432194"
   },
   {
     "skill": "social-media/publish-social-posts",
     "owner": "unassigned",
     "version": "1.0.1",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -3041,14 +3040,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "e33382cae8b66d52a6cd60596e1af0979cff0e18b4fb8b080c19aae85c92a9ed"
+    "notification_digest": "d146409c2ed0ed8dc834e3846e01e279c7e31382bc51b59375153ac30b94d9de"
   },
   {
     "skill": "social-media/report-social-performance",
     "owner": "unassigned",
     "version": "1.1.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -3079,14 +3078,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "b396edae9f5f31d27c9b1bdd0215c363a90293794ed2c18b201ad4b831cf0b20"
+    "notification_digest": "ad641235164846cb46aef3830ba52af433da942544f3cbc122d737523bdf44db"
   },
   {
     "skill": "social-media/triage-social-replies",
     "owner": "unassigned",
     "version": "1.1.1",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
@@ -3117,14 +3116,14 @@
       "aisa-cli": "https://registry.npmjs.org/@aisa-one%2Fcli/latest",
       "aisa-social-provider": "https://aisa.one/docs/openapi-public/aisa-social.json"
     },
-    "notification_digest": "fa8b5e855186a852b2539b4d14fb6c186a80e2d7c6cf99860ab6590f0b52b176"
+    "notification_digest": "5bb1f090a3a18b76c5ae4d7848aabfbd2467dc554b80975cad79460587b30873"
   },
   {
     "skill": "social-media/youtube-search",
     "owner": "unassigned",
     "version": "2.0.0",
     "updated_at": "2026-12-02T11:52:16+08:00",
-    "update_age_days": 28,
+    "update_age_days": 29,
     "verified_at": null,
     "review_age_days": null,
     "status": "owner unassigned; no update in 14 days; review overdue; upstream change pending; monitoring unavailable",
